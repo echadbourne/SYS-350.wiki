@@ -1,3 +1,9 @@
+# Introduction
+
+In this lab we installed ESXi on our in class servers and laid the groundwork for our virtual environments. Below find each of the steps used to complete this lab. Pictures are included where I felt they were needed.
+
+ - 
+
 ## Create a bootable ESXi USB
 1. Download and install [Rufus](https://rufus.ie/en/)
 2. Run Rufus and select your blank USB
