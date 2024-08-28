@@ -3,10 +3,10 @@
 In this lab we installed ESXi on our in class servers and laid the groundwork for our virtual environments. Below find each of the steps used to complete this lab. Pictures are included where I felt they were needed.
 
  - [Create a bootable ESXI USB](https://github.com/echadbourne/SYS-350/wiki/Milestone1:InstallingESXi#create-a-bootable-esxi-usb)
- - (Installing EXSi)[https://github.com/echadbourne/SYS-350/wiki/Milestone1:InstallingESXi#install-esxi-on-the-super]
- - (Network Setup)[https://github.com/echadbourne/SYS-350/wiki/Milestone1:InstallingESXi#network-setup]
- - (Creating Datastores)[https://github.com/echadbourne/SYS-350/wiki/Milestone1:InstallingESXi#creating-a-new-datastore]
- - (Creating a VSwitch)[https://github.com/echadbourne/SYS-350/wiki/Milestone1:InstallingESXi#create-vswitch]
+ - [Installing EXSi](https://github.com/echadbourne/SYS-350/wiki/Milestone1:InstallingESXi#install-esxi-on-the-super)
+ - [Network Setup](https://github.com/echadbourne/SYS-350/wiki/Milestone1:InstallingESXi#network-setup)
+ - [Creating Datastores](https://github.com/echadbourne/SYS-350/wiki/Milestone1:InstallingESXi#creating-a-new-datastore)
+ - [Creating a VSwitch](https://github.com/echadbourne/SYS-350/wiki/Milestone1:InstallingESXi#create-vswitch)
 
 ## Create a bootable ESXi USB
 1. Download and install [Rufus](https://rufus.ie/en/)
