@@ -26,7 +26,7 @@ This is what the download section of the page looks like:
 1. Plug in the USB and restart the server ("Set Power Reset" in the KVMI/HTML5 interface)
 2. Spam F11 to reach the boot menu
 3. Select UEFI: USB 2.0 option (I forgot to get a picture of this but I think this is what it is called)
-4. Select the smallest disk **DO NOT Install to the USB, that would definitely cause problems**
+4. Select the smallest disk - **DO NOT Install to the USB, that would definitely cause problems**
 
 ![image](https://github.com/user-attachments/assets/85eaa6be-7c10-4ab7-a0e4-a6fe4c37a1eb)
 
