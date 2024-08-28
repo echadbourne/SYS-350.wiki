@@ -30,7 +30,7 @@ This is what the download section of the page looks like:
 
 ![image](https://github.com/user-attachments/assets/85eaa6be-7c10-4ab7-a0e4-a6fe4c37a1eb)
 
-5. Set a root password
+5. Set a root password - *Remember this root password because if you forget you will have to restart the whole class*
 
 ## Network Setup
 
