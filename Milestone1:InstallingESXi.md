@@ -32,6 +32,8 @@ This is what the download section of the page looks like:
 
 5. Set a root password - *Remember this root password because if you forget you will have to restart the whole class*
 
+After installation is complete it should reboot automatically
+
 ## Network Setup
 
 Configure the applicable IP addresses and subnets
