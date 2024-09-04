@@ -103,3 +103,13 @@ New VM, Linux distro and Ubuntu (x64). Used these settings for it:
 ### Installing Xubuntu
 
 Minimal installation, and make the useraccount generic, like Champuser. Then wait for it to install
+
+### Final Check
+
+Ping a couple different things to make sure internet connectivity is working
+
+![image](https://github.com/user-attachments/assets/63d71b9a-02b2-4705-9db6-c37e6e447534)
+
+## Reflection
+
+Most tips and tricks are interwoven into the rest of the entry, but I think most of the learning curve for this milestone was learning how to use the ESXi UI to do everything we needed to do. The VM Creation is very similar to the settings I've seen on the VMs we've used for past classes, so that made sense to me. Most of the installations used the default options, and I didn't run into any problems with installation, firewall setup, or mgmt setup.
