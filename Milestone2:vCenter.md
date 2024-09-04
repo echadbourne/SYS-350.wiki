@@ -30,3 +30,16 @@ vSphere ESXi Dump Collector
 
 vSphere AutoDeploy
  - Can automatically provision new physical hosts with a specified image, host profiles, data center, cluster settings, script bundles
+
+### Platform Services Controller
+
+vCenter Single Sign-On
+ - Identify domain for vsphere users
+ - Configure external identity sources
+
+vSphere License Service
+ - Centralized license management
+
+VMware CA
+ - ESXi certs stored locally on each host
+ - VECS serves as a client-side repository for certificate, private keys, and other certificate information
