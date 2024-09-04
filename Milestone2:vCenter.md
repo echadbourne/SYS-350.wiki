@@ -13,3 +13,5 @@ When installing, make sure to select the desktop experience
 use `sconfig` in powershell to install updates and configure other things
 
 Run this [script](https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1) to sysprep the box
+
+Stopped at installing VMWare tools
