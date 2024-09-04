@@ -55,3 +55,11 @@ Browse the new datastore and create a new directory called isos, then upload pfs
 ![image](https://github.com/user-attachments/assets/9697b2d2-2e44-4cc2-92cd-71f14ea09112)
 
 ## Create VSwitch
+
+Networking > Add a standard virtual switch
+
+![image](https://github.com/user-attachments/assets/db35deea-c806-4aeb-94fa-86a3c7214314)
+
+Internal portgroup
+
+![image](https://github.com/user-attachments/assets/1c742364-59c0-4fee-a19a-9b967bc67fc2)
