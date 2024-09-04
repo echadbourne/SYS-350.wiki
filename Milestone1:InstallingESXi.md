@@ -63,3 +63,32 @@ Networking > Add a standard virtual switch
 Internal portgroup
 
 ![image](https://github.com/user-attachments/assets/1c742364-59c0-4fee-a19a-9b967bc67fc2)
+
+## pfsense
+
+The pfsense setup was pretty standard, I had to create a new virtual machine with the following settings:
+
+ - EXSi6.5 Compatability
+ - Other, FreeBSD (64-bit)
+ - Put it in datastore2
+ - 2GB RAM
+ - THIN Provision on the disk
+ - 2 network cards - 1 on VM Network, 2 on 350-Internal (One of these will need to be added)
+ - CD points to pfSense ISO file
+
+### Install pfSense
+
+Use all the defaults, and make sure to select the disk by pressing space when it comes up
+
+Before reboot:
+ - Power off
+ - disconnect cd by changing to "host device"
+ - Take a snapshot called base
+
+### Configure the Firewall
+
+Go through the prompts and set the correct IP addresses
+
+## mgmt1
+
+
