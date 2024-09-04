@@ -91,4 +91,15 @@ Go through the prompts and set the correct IP addresses
 
 ## mgmt1
 
+### Xubuntu VM
 
+New VM, Linux distro and Ubuntu (x64). Used these settings for it:
+ - 5GB RAM
+ - 2 CPU
+ - 30 GB THIN disk
+ - Put it on VMNetwork for installation
+ - Point it to the xubuntu ISO
+
+### Installing Xubuntu
+
+Minimal installation, and make the useraccount generic, like Champuser. Then wait for it to install
