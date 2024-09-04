@@ -6,4 +6,7 @@ Located in the X: drive
 
 ## Step 2: DC1-350
 
-[]
+Set up the VM with 2 CPUs and 8GB of RAM, make sure its pointing to the Windows server ISO, set it up on the VMNetwork rather than the SYS350 internal.
+
+When installing, make sure to select the desktop experience
+
