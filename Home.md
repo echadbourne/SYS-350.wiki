@@ -5,7 +5,9 @@ Welcome to Elizabeth Chadbourne's Tech Journal for SYS-350 Enterprise Virtualiza
 ### Milestones
 
  - [[Milestone 1: Installing ESXi|Milestone1:InstallingESXi]]
+ - [[Milestone 2: vCenter|Milestone2:vCenter]]
 
 ### Notes
 
  - [[In Class Notes First Day|FirstDayNotes]]
+ - [[vCenter Notes|vCenter Notes]]
