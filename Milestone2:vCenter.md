@@ -10,3 +10,4 @@ Set up the VM with 2 CPUs and 8GB of RAM, make sure its pointing to the Windows 
 
 When installing, make sure to select the desktop experience
 
+use `sconfig` in powershell to install updates and configure other things
