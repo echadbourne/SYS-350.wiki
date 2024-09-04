@@ -87,7 +87,7 @@ Before reboot:
 
 ### Configure the Firewall
 
-Go through the prompts and set the correct IP addresses
+Go through the prompts and set the correct IP addresses, then go to 10.0.17.2 to finish setting up the firewall. Default username and password are "admin" and "pfsense"
 
 ## mgmt1
 
