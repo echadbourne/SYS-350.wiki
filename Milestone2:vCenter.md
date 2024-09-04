@@ -14,4 +14,4 @@ use `sconfig` in powershell to install updates and configure other things
 
 Run this [script](https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1) to sysprep the box
 
-Stopped at installing VMWare tools
+Install vmware tools, in ESXi, Action > Guest OS > Install VMWare tools. Then in the vm run setup 64 from the mounted dvd drive
