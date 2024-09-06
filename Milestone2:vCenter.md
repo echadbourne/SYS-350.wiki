@@ -67,9 +67,24 @@ On mgmt1 - Mount the VSCA ISO and make sure it is connected
 
 Navigate to /media/*user*/VMWareVCSA/vcsa-ui-installer/lin64 and run ./installer
 
-Run through the installer, make sure to:
+### Stage 1
+
+Run through the installer, I did this:
+ - Name it "vcenter"
+ - Deployment size small
  - Select Thin Disk
- - The datastore you created (if you have it)
+ - Select the datastore you created (if you have it)
  - Do not lose your VCSA root pass or default SSO Admin pass
+ - FQDN: vcenter.*name*.local
+ - IP address 10.0.17.3
 
 Create your default vcenter domain and admin: administrator@vsphere is a good default
+
+### Stage 2
+
+> The next step of the installation has to do with the time server. The instructions say to use pool.ntp.org directly but that would not work for me, so I synchronized it with the ESXi host and later changed the time server to that ntp one.
+
+New SSO domain:
+ - vsphere.local (default)
+
+No CEIP, and finish
