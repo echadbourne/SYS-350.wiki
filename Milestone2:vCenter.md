@@ -88,3 +88,24 @@ New SSO domain:
  - vsphere.local (default)
 
 No CEIP, and finish
+
+### Update vCenter
+
+Sign into vCenter management interface with root credentials (vcenter.*name*.local:5480)
+
+> It was at this point that I resolved the time server issue from before
+
+Go to update > Check updates for CD ROM and URL
+ - I selected the 8.0.1.00300 version and updated it
+
+### Finishing Up
+
+Create a DataCenter called SYS350, and add super5 has a host
+
+> When adding super5 as a host there were a few tabs that were not anywhere in the instructions. I just left them at the defaults and moved on
+
+I then added both of the licenses that I got for vcenter by clicking the manage license tab and adding the keys from the email to the prompt. Then I assigned each of the licenses under the assets tab
+
+## Step 4: SSO Integration
+
+[]
