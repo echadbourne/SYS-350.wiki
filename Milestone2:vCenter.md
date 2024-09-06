@@ -35,7 +35,7 @@ Configure the networking with the following:
 
 Add ADDS/DNS with Management tools - this doesn't need much explaining and can be found in other labs
  - Created named admin *[name]-adm*, added them to the Domain Admins and Enterprise Admins group
- - Created records for all of the active devices on the network at the moment - fw1, mgmt1, dc1, super5, and vcenter (the ip information for all devices can be found [[here|IP Information]]
+ - Created records for all of the active devices on the network at the moment - fw1, mgmt1, dc1, super5, and vcenter (the ip information for all devices can be found [[here|IPInformation]]
  - Verified that all of the pointer records were correct
 
 > Later I actually went back and redid the records for super5 and vcenter because I had capitalized them by accident and I didn't want it to cause any problems or frustration in the future. This basically just involved deleting the old records and making new ones, because if I tried to make the new ones first it would throw errors
