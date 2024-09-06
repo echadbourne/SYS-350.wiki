@@ -35,11 +35,41 @@ Configure the networking with the following:
 
 Add ADDS/DNS with Management tools - this doesn't need much explaining and can be found in other labs
  - Created named admin *[name]-adm*, added them to the Domain Admins and Enterprise Admins group
- - Created records for all of the active devices on the network at the moment - fw1, mgmt1, dc1, super5, and vcenter (the ip information for all devices can be found [[here|IPInformation]]
+ - Created records for all of the active devices on the network at the moment - fw1, mgmt1, dc1, super5, and vcenter (the ip information for all devices can be found [[here|IPInformation]])
  - Verified that all of the pointer records were correct
 
 > Later I actually went back and redid the records for super5 and vcenter because I had capitalized them by accident and I didn't want it to cause any problems or frustration in the future. This basically just involved deleting the old records and making new ones, because if I tried to make the new ones first it would throw errors
 
 ## Step 3: VCenter Installation
 
-Next I changed the DNS settings on the mgmt server to point towards 10.0.17.4, my AD server
+### Preparation
+
+Next I changed the DNS settings on the mgmt server to point towards 10.0.17.4, my AD server. Then I pinged super5 and vcenter by domain name to make sure they were correct and working 
+
+![image](https://github.com/user-attachments/assets/2f1b37db-6adf-449e-9252-b8a421fb27b5)
+
+> It is important to note that before vcenter is installed the ping will not go through, but it will instead say "destination host unreachable" rather than "could not resolve domain name" or something like that. This means that the domain name is working, which is important for the later installation
+
+You can also `nslookup` each of the hosts to make sure the record is working
+
+Make sure the ESXi host is synced to `pool.ntp.org` as the time server, this will be important later
+ - Host > Manage > Time & Date > NTP Server: `pool.ntp.org`
+
+![image](https://github.com/user-attachments/assets/b3b6998c-ea4f-4068-952e-00daa507ef64)
+
+> I don't know why the service status is "Stopped" but the rest of the lab seemed to work fine so I can deal with that another time
+
+### Starting the Installation
+
+On mgmt1 - Mount the VSCA ISO and make sure it is connected
+
+![image](https://github.com/user-attachments/assets/57678d5d-61c6-43c0-8201-a689a8bff6f4)
+
+Navigate to /media/*user*/VMWareVCSA/vcsa-ui-installer/lin64 and run ./installer
+
+Run through the installer, make sure to:
+ - Select Thin Disk
+ - The datastore you created (if you have it)
+ - Do not lose your VCSA root pass or default SSO Admin pass
+
+Create your default vcenter domain and admin: administrator@vsphere is a good default
