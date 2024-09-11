@@ -1,1 +1,1 @@
-Find the home page [[here|Home]]
+Find the home page and table of contents [[here|Home]]
