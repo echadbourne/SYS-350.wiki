@@ -4,3 +4,20 @@ To start with I had to make sure that my new nested boxes had DNS and PTR record
 
 <img width="701" alt="Screenshot 2024-09-11 at 3 17 20 PM" src="https://github.com/user-attachments/assets/2803ef40-8929-44ee-a90e-5a225b332fd4">
 
+## Step 2: ESXi Autostart
+
+In the ESXi Web console (not vcenter, for some reason this is not possible in vcenter) under "Actions" > Enable autostart, in this order:
+1. FW
+2. MGMT
+3. DC
+4. Vcenter
+
+Then go to Host > Manage > System > Autostart to verify that it is in the right order.
+
+<img width="698" alt="Screenshot 2024-09-11 at 3 28 00 PM" src="https://github.com/user-attachments/assets/c71414b6-61d5-4af1-9028-0c738c863650">
+
+<img width="1144" alt="Screenshot 2024-09-11 at 3 28 26 PM" src="https://github.com/user-attachments/assets/2f50fa76-f9b4-4759-9da0-86e983084d7a">
+
+## Step 3: ESXi Virtual Appliances
+
+[]
