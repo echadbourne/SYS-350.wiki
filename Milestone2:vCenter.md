@@ -108,4 +108,26 @@ I then added both of the licenses that I got for vcenter by clicking the manage 
 
 ## Step 4: SSO Integration
 
-[]
+Start by joining vCenter to your domain, under "Administration" in the Single Sign On tab, go to configuration and Join AD. Use your Domain Admin credentials to join to the domain
+
+![image](https://github.com/user-attachments/assets/3a11f613-995c-410f-8566-b98eb469b06d)
+
+> I had problems with the time server not being synced, it was fine on vcenter but not on the Domain Controller or ESXi. To remedy this I ran the following:
+> - `net stop n32time`
+> - `w32tm /config /syncfromflags:manual /manualpeerlist:"pool.ntp.org"`
+> - `w32tm /config /update`
+> - `w32tm /resync /rediscover`
+>
+> I also had problems with the ESXi time server not running, and I had to manually turn it on in the services tab of the ESXi interface
+
+Reboot vcenter from the management console - this took a long time and I had to redo it because it didn't work the first time
+
+In the Users and Groups under Single Sign On go to the Administrators section in Groups and add [name].local domain administrators
+
+![image](https://github.com/user-attachments/assets/21a2f906-672e-4fb4-b19c-cd94346478c8)
+
+![image](https://github.com/user-attachments/assets/faf1ec28-e157-4aa0-835f-df1e71322c9d)
+
+Log out and log back in
+
+> I also had problems with this, for some reason my domain admin was not a domain admin so I needed to add that in later
