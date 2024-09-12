@@ -22,4 +22,8 @@ Then go to Host > Manage > System > Autostart to verify that it is in the right 
 
 To begin with I had to download the .ova file because the link version was not working (403 Forbidden) so I downloaded the .zip file, and unziped it with `unzip [name]
 
-I then started the deployment of the ova file by right clicking the folder with all of my vms, and clicking "Deploy OVA," Uploaded the file, named it, and finished the wizard.
+I then started the deployment of the ova file by right clicking SYS350 under the first tab in vcenter, and clicking "Deploy OVA," Uploaded the file, named it, and finished the wizard.
+
+![Screenshot 2024-09-12 at 11 06 11 AM](https://github.com/user-attachments/assets/0d22d0d6-c4a4-4758-bff7-25e19d55ee30)
+
+
