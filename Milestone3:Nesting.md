@@ -30,3 +30,6 @@ Config all 3 nested devices, similar to the screenshot shown
 
 ![Screenshot 2024-09-12 at 11 26 53 AM](https://github.com/user-attachments/assets/a9013bde-c1e4-432b-8715-7227ce2c6342)
 
+Tweak the settings in super5 to allow the nested hosts to work: *ESXI Host Site > Networking > 350-Internal > Edit Settings > Security*
+
+![Screenshot 2024-09-12 at 11 29 16 AM](https://github.com/user-attachments/assets/8c649cc0-2bf1-4d25-8c46-7e88bf83f79c)
