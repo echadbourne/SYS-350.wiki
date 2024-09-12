@@ -20,4 +20,4 @@ Then go to Host > Manage > System > Autostart to verify that it is in the right 
 
 ## Step 3: ESXi Virtual Appliances
 
-[]
+How to unzip things: `dpkg`
