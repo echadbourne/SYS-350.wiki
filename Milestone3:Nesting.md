@@ -33,3 +33,8 @@ Config all 3 nested devices, similar to the screenshot shown
 Tweak the settings in super5 to allow the nested hosts to work: *ESXI Host Site > Networking > 350-Internal > Edit Settings > Security*
 
 ![Screenshot 2024-09-12 at 11 29 16 AM](https://github.com/user-attachments/assets/8c649cc0-2bf1-4d25-8c46-7e88bf83f79c)
+
+I then added all 3 of the nested hosts to SYS350. I did have to ping each of them by hostname to make sure they were on and connected properly, and after a bit of time they were. Like Super5, I left most things at the defaults, entered information where needed, and assigned the license at that step of the setup wizard.
+
+![Screenshot 2024-09-12 at 11 46 54 AM](https://github.com/user-attachments/assets/135ba5a6-e75c-490c-8477-7adc159a0264)
+
