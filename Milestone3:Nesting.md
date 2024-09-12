@@ -26,4 +26,7 @@ I then started the deployment of the ova file by right clicking SYS350 under the
 
 ![Screenshot 2024-09-12 at 11 06 11 AM](https://github.com/user-attachments/assets/0d22d0d6-c4a4-4758-bff7-25e19d55ee30)
 
+Config all 3 nested devices, similar to the screenshot shown
+
+![Screenshot 2024-09-12 at 11 26 53 AM](https://github.com/user-attachments/assets/a9013bde-c1e4-432b-8715-7227ce2c6342)
 
