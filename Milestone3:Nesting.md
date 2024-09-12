@@ -20,4 +20,6 @@ Then go to Host > Manage > System > Autostart to verify that it is in the right 
 
 ## Step 3: ESXi Virtual Appliances
 
-How to unzip things: `unzip [name]`
+To begin with I had to download the .ova file because the link version was not working (403 Forbidden) so I downloaded the .zip file, and unziped it with `unzip [name]
+
+I then started the deployment of the ova file by right clicking the folder with all of my vms, and clicking "Deploy OVA," Uploaded the file, named it, and finished the wizard.
