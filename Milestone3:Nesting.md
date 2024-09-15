@@ -46,3 +46,7 @@ I used DHCP on pfSense. To do this entered the LAN configuration and set the IP 
 
 >  I realize that I could have done this entirely with the GUI, but my brain is tired of networking today so this is what I did.
 
+## Ubuntu Template
+
+Next I downloaded the ubuntu iso from the class server and set it up as a vm in vcenter with the following configurations:
+
