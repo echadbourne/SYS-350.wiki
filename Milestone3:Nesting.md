@@ -1,4 +1,4 @@
-> Before even starting I had to install chrome remote desktop on my management server. I achieved this by downloading the .deb file, running `sudo dpkg -i [name]` on that file, fixing the broke install/installing dependencies with `sudo apt --fix broken install` and running the original install command again
+> Before even starting I had to install chrome remote desktop on my management server. I achieved this by downloading the .deb file, running `sudo dpkg -i [name]` on that file, fixing the broke install/installing dependencies with `sudo apt --fix broken install` and running the original install command again to make sure the install worked. Then there was a configuration I needed to do, and it worked!
 
 # Part 1: Nested Virtualization
 
