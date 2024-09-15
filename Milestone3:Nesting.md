@@ -1,3 +1,5 @@
+> Before even starting I had to install chrome remote desktop on my management server. I achieved this by downloading the .deb file, running `sudo dpkg -i [name]` on that file, fixing the broke install/installing dependencies with `sudo apt --fix broken install` and running the original install command again
+
 # Part 1: Nested Virtualization
 
 To start with I had to make sure that my new nested boxes had DNS and PTR records according to the [[IP Resource|A:IPInformation]]
