@@ -38,3 +38,11 @@ I then added all 3 of the nested hosts to SYS350. I did have to ping each of the
 
 ![Screenshot 2024-09-12 at 11 46 54 AM](https://github.com/user-attachments/assets/135ba5a6-e75c-490c-8477-7adc159a0264)
 
+# Part 2: Templates
+
+## DHCP
+
+I used DHCP on pfSense. To do this entered the LAN configuration and set the IP again, and enabled DHCP on the LAN. I then went to the online management portal and configured the DHCP with all of the pertinent information. All I set was the DNS server, Default Gateway, and domain name. Everything else was default
+
+>  I realize that I could have done this entirely with the GUI, but my brain is tired of networking today so this is what I did.
+
