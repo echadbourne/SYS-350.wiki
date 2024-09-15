@@ -50,3 +50,5 @@ I used DHCP on pfSense. To do this entered the LAN configuration and set the IP 
 
 Next I downloaded the ubuntu iso from the class server and set it up as a vm in vcenter with the following configurations:
 
+ - Thin Provision hard disk
+ - CD point to iso
