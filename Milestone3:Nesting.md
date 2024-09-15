@@ -52,3 +52,8 @@ Next I downloaded the ubuntu iso from the class server and set it up as a vm in 
 
  - Thin Provision hard disk
  - CD point to iso
+
+I turned on the new vm, and proceeded with the ubuntu installation, using this as my default setup:
+
+![image](https://github.com/user-attachments/assets/42fe025b-6f06-4f61-9562-4a428f22ee3a)
+
