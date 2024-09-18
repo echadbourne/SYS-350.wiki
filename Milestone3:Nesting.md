@@ -69,6 +69,13 @@ Install perl, it was already installed and the latest version
 
 ![{AEF2BFA2-430A-4B72-898B-DBDD3DD02B9F}](https://github.com/user-attachments/assets/64f4596e-2ce9-424f-aaae-57371432e086)
 
+**Power down, snapshot called base**
+
+### Convert to Template
+
+![{03719CA0-5E86-4899-BEAA-A60DF7A3CB6B}](https://github.com/user-attachments/assets/5a297b68-67bf-415e-8147-366f8f9e0ddb)
+
+
 ## Kali Template
 
 For kali I used the same specs as the Ubuntu install, seen below, then ran through the installer with the same username and password (deployer account) as the Ubuntu vm. During the installation I left everything at the defaults.
@@ -85,3 +92,4 @@ Install perl, it was already installed on the vm
 
 ![{3C848442-3009-4A0D-A240-6D54F9448D26}](https://github.com/user-attachments/assets/0d216343-1e71-43d2-b39b-778dc8c08ca8)
 
+**Power down, snapshot called based, convert to template**
