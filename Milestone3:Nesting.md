@@ -73,8 +73,15 @@ Install perl, it was already installed and the latest version
 
 ### Convert to Template
 
+Right click the vm > Templates > Convert to template
+
 ![{03719CA0-5E86-4899-BEAA-A60DF7A3CB6B}](https://github.com/user-attachments/assets/5a297b68-67bf-415e-8147-366f8f9e0ddb)
 
+Hamburger Menu > Policies and Profiles > VM Customization Specifications. Create a new one with the following settings:
+
+![{A5E23E92-BB7F-4321-A3D6-C0E3EACCC616}](https://github.com/user-attachments/assets/5c7be959-e9ee-42b0-867e-e51bcafd0f45)
+
+> I ended up making both of the templates simultaneously because there was a lot of waiting for both to install and do things, 
 
 ## Kali Template
 
@@ -93,3 +100,20 @@ Install perl, it was already installed on the vm
 ![{3C848442-3009-4A0D-A240-6D54F9448D26}](https://github.com/user-attachments/assets/0d216343-1e71-43d2-b39b-778dc8c08ca8)
 
 **Power down, snapshot called based, convert to template**
+
+### Kali Specification
+
+![{D4FDB547-922D-463C-BEBE-9CE615F35C0E}](https://github.com/user-attachments/assets/6865da04-5c02-4bfa-a86a-6a5e722e1041)
+
+## Deploy VM from template
+
+Create a new VM > Deploy from template
+
+### Ubuntu
+
+Named it ubuntu1-elizabeth, set the ip address to 10.0.17.110, selected Customize Guest OS to select your specification to be able to do the hostname and ip address
+
+![{9CC3373E-C6AD-4753-B502-56F6AD711CD3}](https://github.com/user-attachments/assets/212a73ca-544a-44ff-850f-5cbf8b6c48e5)
+
+![{32DDB085-A359-4A35-8791-F7AA88A1A9F5}](https://github.com/user-attachments/assets/27e3f017-021e-45d6-8ba7-21ddb3cd9bf5)
+
