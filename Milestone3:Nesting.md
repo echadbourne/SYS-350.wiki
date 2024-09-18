@@ -1,4 +1,4 @@
-> Before even starting I had to install chrome remote desktop on my management server. I achieved this by downloading the .deb file, running `sudo dpkg -i [name]` on that file, fixing the broke install/installing dependencies with `sudo apt --fix broken install` and running the original install command again to make sure the install worked. Then there was a configuration I needed to do, and it worked!
+> Before even starting I had to install chrome remote desktop on my management server. I achieved this by downloading the .deb file, running `sudo dpkg -i [name]` on that file, fixing the broken install/installing dependencies with `sudo apt --fix broken install` and running the original install command again to make sure the install worked. Then there was a configuration I needed to do, and it worked!
 
 # Part 1: Nested Virtualization
 
@@ -22,7 +22,7 @@ Then go to Host > Manage > System > Autostart to verify that it is in the right 
 
 ## Step 3: ESXi Virtual Appliances
 
-To begin with I had to download the .ova file because the link version was not working (403 Forbidden) so I downloaded the .zip file, and unziped it with `unzip [name]
+> To begin with I had to download the .ova file because the link version was not working (403 Forbidden) so I downloaded the .zip file, and unziped it with `unzip [name]`
 
 I then started the deployment of the ova file by right clicking SYS350 under the first tab in vcenter, and clicking "Deploy OVA," Uploaded the file, named it, and finished the wizard.
 
@@ -36,7 +36,9 @@ Tweak the settings in super5 to allow the nested hosts to work: *ESXI Host Site 
 
 ![Screenshot 2024-09-12 at 11 29 16 AM](https://github.com/user-attachments/assets/8c649cc0-2bf1-4d25-8c46-7e88bf83f79c)
 
-I then added all 3 of the nested hosts to SYS350. I did have to ping each of them by hostname to make sure they were on and connected properly, and after a bit of time they were. Like Super5, I left most things at the defaults, entered information where needed, and assigned the license at that step of the setup wizard.
+I then added all 3 of the nested hosts to SYS350. I did have to ping each of them by hostname to make sure they were on and connected properly, and after a bit of time they were. Like Super5, I left most things at the defaults, entered information where needed, and assigned the license at that step of the setup wizard. 
+
+> In order for this to work I needed to make sure all of the nested hosts were on, because they could not be added if they were off
 
 ![Screenshot 2024-09-12 at 11 46 54 AM](https://github.com/user-attachments/assets/135ba5a6-e75c-490c-8477-7adc159a0264)
 
@@ -59,11 +61,17 @@ I turned on the new vm, and proceeded with the ubuntu installation, using this a
 
 ![image](https://github.com/user-attachments/assets/42fe025b-6f06-4f61-9562-4a428f22ee3a)
 
+> I had a ton of problems with getting ubuntu to install properly, I even tried a few other distros (mint and xubuntu) and had very little luck. Turns out I needed to install ubtuntu in offline mode. If it was installing in online mode it would get stuck on "Get 85," but if it was installing in offline mode it got past "Get 85" just fine. Once I got a working Ubuntu install, things seemed to work as intended.
+
 ### Install VmWare tools
 
-In vSphere, click on the notification that says vmtools is not installed, and mount the drive to the vm. In the vm, move the compressed file to another folder (eg Downloads) and extract it, then via command line run the vmtools installer .pl document. I left everything at the defaults in the script, then checked the version with `vmware-toolbox-cmd -v` command:
+In vSphere, click on the notification that says vmtools is not installed, and mount the drive to the vm. 
 
-![{38D2B6ED-E71B-41E4-818E-DC0196152258}](https://github.com/user-attachments/assets/850bf9bb-57c6-4295-8513-0c19f4524ca2)
+> In the vm, move the compressed file to another folder (eg Downloads) and extract it, then via command line run the vmtools installer .pl document. I left everything at the defaults in the script, then checked the version with `vmware-toolbox-cmd -v` command:
+>
+> ![{38D2B6ED-E71B-41E4-818E-DC0196152258}](https://github.com/user-attachments/assets/850bf9bb-57c6-4295-8513-0c19f4524ca2)
+>
+> If you tried to extract the compressed folder from the drive to another location it would give a "no space" error, which is why copying the zipped folder to somewhere else first was necessary. Of note, if you need to check drive space on linux you can use the command `df -h`
 
 Install perl, it was already installed and the latest version
 
@@ -81,11 +89,11 @@ Hamburger Menu > Policies and Profiles > VM Customization Specifications. Create
 
 ![{A5E23E92-BB7F-4321-A3D6-C0E3EACCC616}](https://github.com/user-attachments/assets/5c7be959-e9ee-42b0-867e-e51bcafd0f45)
 
-> I ended up making both of the templates simultaneously because there was a lot of waiting for both to install and do things, 
+> I ended up making both of the templates simultaneously because there was a lot of waiting for both to install and do things, so while I was waiting on one task I would swap to the other, eg. Kali installing, so go work on Ubuntu Template things
 
 ## Kali Template
 
-For kali I used the same specs as the Ubuntu install, seen below, then ran through the installer with the same username and password (deployer account) as the Ubuntu vm. During the installation I left everything at the defaults.
+For Kali I used the same specs as the Ubuntu install, seen below, then ran through the installer with the same username and password (deployer account) as the Ubuntu vm. During the installation I left everything at the defaults.
 
 ![image](https://github.com/user-attachments/assets/84e9d368-3b7c-4e22-8a12-c7c581197403)
 
@@ -103,6 +111,8 @@ Install perl, it was already installed on the vm
 
 ### Kali Specification
 
+Same process as the Ubuntu Specification
+
 ![{D4FDB547-922D-463C-BEBE-9CE615F35C0E}](https://github.com/user-attachments/assets/6865da04-5c02-4bfa-a86a-6a5e722e1041)
 
 ## Deploy VM from template
@@ -117,6 +127,16 @@ Named it ubuntu1-elizabeth, set the ip address to 10.0.17.110, selected Customiz
 
 ![{32DDB085-A359-4A35-8791-F7AA88A1A9F5}](https://github.com/user-attachments/assets/27e3f017-021e-45d6-8ba7-21ddb3cd9bf5)
 
+> The template did not set the ip like it was supposed to but it should get DHCP
+
 ### Kali
 
 ![{792A7BA4-10B6-4F52-A92B-3DF3329142DF}](https://github.com/user-attachments/assets/afe450bf-1c00-4355-8a21-ad0ed0ac9be6)
+
+<img width="947" alt="Screenshot 2024-09-18 at 1 23 28 PM" src="https://github.com/user-attachments/assets/b083bbc5-b536-485e-a769-59edb042835a">
+
+> I think this is the right screenshot, in all the craziness there was lots of cloning happening. But this shows a vm cloned from a template, which is the goal here
+
+> Another note, I had problems with my Kali template not working correctly after it's conversion. I ended up having to make a whole new Kali vm on Datastore 1 rather than Datastore 2, cloning it for safekeeping, and then converting it to a template, which then worked. I think Datastore 2 might be a bit broken, but the point is I have a working Kali template. 
+
+> The kali specification didn't do what it was supposed to but we checked it in class and it should have been fine.
