@@ -61,5 +61,7 @@ I turned on the new vm, and proceeded with the ubuntu installation, using this a
 
 ## Kali Template
 
+For kali I used the same specs as the Ubuntu install, seen below, then ran through the installer with the same username and password (deployer account) as the Ubuntu vm.
+
 ![image](https://github.com/user-attachments/assets/84e9d368-3b7c-4e22-8a12-c7c581197403)
 
