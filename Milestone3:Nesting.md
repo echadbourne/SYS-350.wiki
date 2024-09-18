@@ -59,3 +59,7 @@ I turned on the new vm, and proceeded with the ubuntu installation, using this a
 
 ![image](https://github.com/user-attachments/assets/42fe025b-6f06-4f61-9562-4a428f22ee3a)
 
+## Kali Template
+
+![image](https://github.com/user-attachments/assets/84e9d368-3b7c-4e22-8a12-c7c581197403)
+
