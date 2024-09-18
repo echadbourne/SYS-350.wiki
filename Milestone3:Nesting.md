@@ -59,6 +59,16 @@ I turned on the new vm, and proceeded with the ubuntu installation, using this a
 
 ![image](https://github.com/user-attachments/assets/42fe025b-6f06-4f61-9562-4a428f22ee3a)
 
+### Install VmWare tools
+
+In vSphere, click on the notification that says vmtools is not installed, and mount the drive to the vm. In the vm, move the compressed file to another folder (eg Downloads) and extract it, then via command line run the vmtools installer .pl document. I left everything at the defaults in the script, then checked the version with `vmware-toolbox-cmd -v` command:
+
+![{38D2B6ED-E71B-41E4-818E-DC0196152258}](https://github.com/user-attachments/assets/850bf9bb-57c6-4295-8513-0c19f4524ca2)
+
+Install perl, it was already installed and the latest version
+
+![{AEF2BFA2-430A-4B72-898B-DBDD3DD02B9F}](https://github.com/user-attachments/assets/64f4596e-2ce9-424f-aaae-57371432e086)
+
 ## Kali Template
 
 For kali I used the same specs as the Ubuntu install, seen below, then ran through the installer with the same username and password (deployer account) as the Ubuntu vm. During the installation I left everything at the defaults.
@@ -66,3 +76,12 @@ For kali I used the same specs as the Ubuntu install, seen below, then ran throu
 ![image](https://github.com/user-attachments/assets/84e9d368-3b7c-4e22-8a12-c7c581197403)
 
 > I chose kali for the second template because I didn't feel like using Rocky, I like it, and it has tools I can use for troubleshooting any potential network issues if they arise. I won't need to download anything to another vm. Plus it is an extremely versatile flavor of linux.
+
+vmtools was already installed on the kali box, heres the version:
+
+![{D0FC3412-DB1E-41EB-9EF7-28876B994075}](https://github.com/user-attachments/assets/0945dfc6-15eb-4253-a357-3a23569ad2c6)
+
+Install perl, it was already installed on the vm
+
+![{3C848442-3009-4A0D-A240-6D54F9448D26}](https://github.com/user-attachments/assets/0d216343-1e71-43d2-b39b-778dc8c08ca8)
+
