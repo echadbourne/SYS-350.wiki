@@ -61,7 +61,8 @@ I turned on the new vm, and proceeded with the ubuntu installation, using this a
 
 ## Kali Template
 
-For kali I used the same specs as the Ubuntu install, seen below, then ran through the installer with the same username and password (deployer account) as the Ubuntu vm.
+For kali I used the same specs as the Ubuntu install, seen below, then ran through the installer with the same username and password (deployer account) as the Ubuntu vm. During the installation I left everything at the defaults.
 
 ![image](https://github.com/user-attachments/assets/84e9d368-3b7c-4e22-8a12-c7c581197403)
 
+> I chose kali for the second template because I didn't feel like using Rocky, I like it, and it has tools I can use for troubleshooting any potential network issues if they arise. I won't need to download anything to another vm. Plus it is an extremely versatile flavor of linux.
