@@ -15,3 +15,10 @@ Visual Studio:
 ## Set up git
 
 [refer to sys320 ubuntu instructions, but done as logged in user]
+
+## Coding
+
+[]
+
+## pfSense VMtools
+
