@@ -22,3 +22,6 @@ Visual Studio:
 
 ## pfSense VMtools
 
+https://forum.netgate.com/topic/166815/pfsense-unable-to-check-for-update-n-unable-to-retrieve-package-information/11
+
+https://docs.netgate.com/pfsense/en/latest/config/general.html
