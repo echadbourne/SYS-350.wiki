@@ -1,3 +1,5 @@
+## Prerequisites
+
 Start by installing PivMomi, vscode, and git:
  - `sudo apt update`
  - `sudo apt install python3-pip`
@@ -49,6 +51,8 @@ Add, commit, push as needed!
 ## Coding
 
 ### Vsession
+
+Start by configuring the json as shown
 
 **References**
 
