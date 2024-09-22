@@ -58,9 +58,9 @@ For this section I needed to figure out how to use a json file, which I had neve
 ![{3C25CC16-8635-44E2-8850-0919A876AFD8}](https://github.com/user-attachments/assets/b61433e4-531a-47da-a4ba-832fcc914c10)
 
 Because I was also using `passw = getpass.getpass()` to securely get the password as a variable, I then was able to just use this for the SmartConnect function:
- - `SmartConnect(host=vhost, user=vadmin, pwd=passw, sslContent=s`
+ - `SmartConnect(host=vhost, user=vadmin, pwd=passw, sslContent=s)`
 
-> the `s` variable specifies the SSL protocol, which was earlier defined as `s = ssl.SSLContext(ssl.PROTOCOL_TLSv1_2)
+> the `s` variable specifies the SSL protocol, which was earlier defined as `s = ssl.SSLContext(ssl.PROTOCOL_TLSv1_2)`
 
 From there I was able to get all of the applicable information by using `si.[thing]`, which was even used later in other parts of this lab. I actually had done enough foundational work in this document that I ended up importing it to the other as well to be able to use their variables.
 
