@@ -83,7 +83,13 @@ https://github.com/vmware/pyvmomi-community-samples/blob/master/samples/getvnici
 
 ## pfSense VMtools
 
-https://forum.netgate.com/topic/166815/pfsense-unable-to-check-for-update-n-unable-to-retrieve-package-information/11
+> I was having some problems getting my pfsense firewall to get packages in the package manager, and when I went to update the package repo I was getting a ssl certificate problem when I ran `pkg-static -d update` To fix this I ran `certctl rehash`, then `pkg-static -d update` again, and it worked! I was successfully able to update the package repo on my pfsense, and I found the vm-tools package that I needed
 
-https://docs.netgate.com/pfsense/en/latest/config/general.html
+Go to the Package Manager in the pfSense GUI > Available Packages > Search for "vm" and select "Open-VM-Tools"
+
+<img width="1182" alt="Screenshot 2024-09-23 at 10 43 25 AM" src="https://github.com/user-attachments/assets/9c89b3b0-2d0c-4183-a29d-564390b604ba">
+
+<img width="1185" alt="Screenshot 2024-09-23 at 10 44 52 AM" src="https://github.com/user-attachments/assets/21b66a5a-5e91-44a0-907e-fa0306f9ae61">
+
+And now vmtools is installed on pfSense!
 
