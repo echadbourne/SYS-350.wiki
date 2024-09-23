@@ -93,3 +93,6 @@ Go to the Package Manager in the pfSense GUI > Available Packages > Search for "
 
 And now vmtools is installed on pfSense!
 
+**References**
+
+https://forum.netgate.com/topic/185510/certificate-error-while-running-pkg-update-2024/2
