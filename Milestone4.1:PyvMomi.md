@@ -14,6 +14,8 @@ Install as logged in user:
 Visual Studio:
  - `sudo snap install code --classic`
 
+> Something you can use to help with getting certain things from vcenter with pyvimomi later is going to the vcenter address/mob and signing in
+
 ## Set up git
 
 ### SSH Connection
