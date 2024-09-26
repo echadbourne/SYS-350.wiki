@@ -72,16 +72,26 @@ For this section my only references are in class resources (the demonstration vi
 
 ### VSession
 
+This one involved getting information from both the management box and the vcenter box, I ended up using getpass and socket to grab information from the management box, and Natalie pointed me in the right direction of where to find the domain user, because I was not able to do that on my own. As I expected it was a simple thing, just content > sessionManager > currentSession > userName but I would not have known where to look for that.
+
+The vcenter host name is just pulled from the json file like in vconnect.
+
 **References**
 
 https://www.geeksforgeeks.org/display-hostname-ip-address-python/
 
 ### VDetail
 
+This one definitely took the longest. My biggest struggle here was parsing all of the community samples we were given and making them make sense in my brain. It seemed like most of them were overcomplicating things in a way they did not need to be overcomplicated, and I think the biggest overall challenge was tracking where this info was even coming from in the first place. I took a look at a few different things, and asked a classmate questions to help me understand what was going on (yay Natalie!) and I think I have a good understanding of how everything works now. For me the learning curve was definitely understanding the examples and writing it my own way that made sense to me.
+
 **References**
 
 https://vthinkbeyondvm.com/pyvmomi-tutorial-how-to-get-all-the-core-vcenter-server-inventory-objects-and-play-around/
 https://github.com/vmware/pyvmomi-community-samples/blob/master/samples/getvnicinfo.py
+
+### VM-Utils
+
+This gave me no problems. It pulls from all of the other files that each contain their own set of functions that do whatever they need to do, and puts it together in this pretty little package that the user can use to query for information. This was the one part of this project that made sense to me right out of the box.
 
 ## pfSense VMtools
 
