@@ -28,7 +28,15 @@ Create a second datastore, similar to the first, with these configurations:
 
 ![image](https://github.com/user-attachments/assets/9e80da79-5d63-4944-93dd-7381158fee11)
 
+Go through the process of deploying a new VM from a template, and make sure to select the Super5-NFS-VMs Datastore
 
+![image](https://github.com/user-attachments/assets/e3dc9a0d-03ad-43dc-9283-98bf500c006c)
+
+Make sure to check if the vm is Thin Provisioned by clicking "customize hardware" and dropping down the hard disk
+
+![image](https://github.com/user-attachments/assets/7650f362-ada7-46a3-87ec-69375e0ba768)
+
+![image](https://github.com/user-attachments/assets/a8da2194-273e-418e-b506-13568f8857a6)
 
 # Part 2
 
