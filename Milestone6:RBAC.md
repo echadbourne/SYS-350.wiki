@@ -100,4 +100,4 @@ Edit the restricted user permission to use the new role, and now charlie cannot 
 
 # Security Implications
 
-[]
+NFS is vulnerable because it can be easily intercepted or seen. There was no authentication needed for me to put files into the NFS, so if an attacker were to find a vulnerable NFS Server they could easily interfere with the files on there, either just seeing them, editing or changing them, or adding something malicious. Specifically, NFS version 3 provides less security and authentication features, meaning overall it is less secure than NFS version 4 or higher.
