@@ -19,3 +19,7 @@ Create two new AD groups (in AD Users and Computers, New > Group)
 Adjust the Alice folder so that it has the following permissions:
 
 ![image](https://github.com/user-attachments/assets/8b4d5125-e9bd-42d3-a565-edae5ec84aa4)
+
+Drag a VM to the alice folder, then verify that alice can only see that one VM:
+
+![image](https://github.com/user-attachments/assets/24c84c29-fb3b-476a-9e10-fb625e267dbd)
