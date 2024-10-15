@@ -1,3 +1,16 @@
+# Part 1
+
+## New datastore NFSshare
+
+Go to datastores, right click on SYS-350, Storage > New Datastore > Select NFS
+ - NFS 4.1
+ - No kerberos
+ - Attached to Super5 (none of the nested hosts)
+
+Following configuration:
+
+![image](https://github.com/user-attachments/assets/04d43540-aa2d-4cd8-8fd4-fec91a458239)
+
 # Part 2
 
 ## RBAC
