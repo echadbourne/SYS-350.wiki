@@ -31,3 +31,11 @@ Add another vm to the shared VM's folder, and add permissions so power users are
 This means that bob will not be able to take a snapshot of the vm, but he can see it
 
 ![image](https://github.com/user-attachments/assets/6b2630fe-b3a7-4af0-aeee-5fe1cf1277e1)
+
+### Cloning Roles
+
+Go to Administration > Roles > Select the role you want to clone, then press "clone"
+
+![image](https://github.com/user-attachments/assets/6d13ba62-f386-45ed-961c-a98b5969c1ed)
+
+Edit the cloned role to remove power on and off functionality
