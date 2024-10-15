@@ -24,6 +24,10 @@ Then uploaded the file to the NFS share by clicking "upload" and selecting my fi
 
 ## Task 2
 
+Create a second datastore, similar to the first, with these configurations:
+
+![image](https://github.com/user-attachments/assets/9e80da79-5d63-4944-93dd-7381158fee11)
+
 
 
 # Part 2
