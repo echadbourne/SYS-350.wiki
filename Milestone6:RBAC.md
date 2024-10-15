@@ -28,3 +28,6 @@ Add another vm to the shared VM's folder, and add permissions so power users are
 
 ![image](https://github.com/user-attachments/assets/6f84fc66-8317-43b7-a6ef-795d7420a331)
 
+This means that bob will not be able to take a snapshot of the vm, but he can see it
+
+![image](https://github.com/user-attachments/assets/6b2630fe-b3a7-4af0-aeee-5fe1cf1277e1)
