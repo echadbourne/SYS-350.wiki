@@ -38,6 +38,14 @@ Make sure to check if the vm is Thin Provisioned by clicking "customize hardware
 
 ![image](https://github.com/user-attachments/assets/0aa92c96-e87f-4a13-bfca-d1226bd0b5cd)
 
+Cloned VM in the datastore:
+
+![image](https://github.com/user-attachments/assets/25be6550-0379-4aad-ae21-7e43d7bfbe4b)
+
+> At first it showed my new VM as orphaned, which was a little startling since I had problems with cloned VMs being orphaned when I created them in the past. That was related to my datastore not having enough room, so I was worried that someone had accidently filled up the space with a thick provisioned vm. This did not turn out to be the case though, as I waited a bit and as I was drafting my email it fixed itself, so I think the VM showed as orphaned while it was being created
+
+> Also, it shows the VM as being in both datastore2 and the NFS datastore, I'm not sure why it does that since I only selected the NFS datastore, but if it's in the shared folder (which it is) than I'm not too worried. I suspect it might have to do with having to select super 5 as the deploying host.
+
 # Part 2
 
 ## RBAC
@@ -72,6 +80,8 @@ This means that bob will not be able to take a snapshot of the vm, but he can se
 
 ![image](https://github.com/user-attachments/assets/6b2630fe-b3a7-4af0-aeee-5fe1cf1277e1)
 
+> I didn't really have any problems with this section, which is why there isn't much reflection. It all seemed pretty straightforward. Create an AD group, then assign a specific vsphere role to that group for a specific folder.
+
 ### Cloning Roles
 
 Go to Administration > Roles > Select the role you want to clone, then press "clone"
@@ -85,3 +95,5 @@ Edit the cloned role to remove power on and off functionality
 Edit the restricted user permission to use the new role, and now charlie cannot power on or off a vm in that folder
 
 ![image](https://github.com/user-attachments/assets/db5a31e0-69a6-4b43-be0c-86d32b250624)
+
+> This was also pretty simple. clone a role that has most of what you need, but edit one small setting in it, then edit the permissions to reflect the new role
