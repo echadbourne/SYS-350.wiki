@@ -1,6 +1,8 @@
-# Part 1
+# Part 1: Storage with NFS
 
-## New datastore NFSshare
+## Task 1
+
+### New datastore NFSshare
 
 Go to datastores, right click on SYS-350, Storage > New Datastore > Select NFS
  - NFS 4.1
@@ -19,6 +21,10 @@ Then uploaded the file to the NFS share by clicking "upload" and selecting my fi
 ![image](https://github.com/user-attachments/assets/0e6e3861-05be-46df-a4af-719d003355be)
 
 > This didn't work the first time, I had to open the esxi console and accept the certificate to get it to work. I suspect the certificate had just expired since this management computer basically never turns off
+
+## Task 2
+
+
 
 # Part 2
 
