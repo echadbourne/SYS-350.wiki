@@ -11,3 +11,11 @@ Make sure to uncheck "User must change password at next login
 ![{80847226-EAB1-4990-A93A-1F462898F508}](https://github.com/user-attachments/assets/9eb6d928-0599-43e0-89d8-dc9b3d9f3714)
 
 ![{261A291B-EFC2-4B0A-BC20-88853065ED0C}](https://github.com/user-attachments/assets/dd6b2555-af5b-457e-8eb5-2580b2ed971e)
+
+Create two new AD groups (in AD Users and Computers, New > Group)
+ - sys350-power-user (alice)
+ - sys350-restricted-user (bob and charlie)
+
+Adjust the Alice folder so that it has the following permissions:
+
+![image](https://github.com/user-attachments/assets/8b4d5125-e9bd-42d3-a565-edae5ec84aa4)
