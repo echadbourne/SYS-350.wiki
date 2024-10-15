@@ -11,6 +11,15 @@ Following configuration:
 
 ![image](https://github.com/user-attachments/assets/04d43540-aa2d-4cd8-8fd4-fec91a458239)
 
+I then created a file called "super5.txt" by just echoing some text to a file with that name, like so:
+ - `echo "I am super 5" > super5.txt`
+
+Then uploaded the file to the NFS share by clicking "upload" and selecting my file
+
+![image](https://github.com/user-attachments/assets/0e6e3861-05be-46df-a4af-719d003355be)
+
+> This didn't work the first time, I had to open the esxi console and accept the certificate to get it to work. I suspect the certificate had just expired since this management computer basically never turns off
+
 # Part 2
 
 ## RBAC
