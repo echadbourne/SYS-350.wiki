@@ -36,7 +36,7 @@ Make sure to check if the vm is Thin Provisioned by clicking "customize hardware
 
 ![image](https://github.com/user-attachments/assets/7650f362-ada7-46a3-87ec-69375e0ba768)
 
-![image](https://github.com/user-attachments/assets/a8da2194-273e-418e-b506-13568f8857a6)
+![image](https://github.com/user-attachments/assets/0aa92c96-e87f-4a13-bfca-d1226bd0b5cd)
 
 # Part 2
 
