@@ -26,4 +26,5 @@ Drag a VM to the alice folder, then verify that alice can only see that one VM:
 
 Add another vm to the shared VM's folder, and add permissions so power users are "Virtual Machine Power User" and restricted users are "Virtual Machine Console User." At this point my setup looks like this:
 
-![image](https://github.com/user-attachments/assets/cd96e19b-320e-471c-acf1-625d0320ab02)
+![image](https://github.com/user-attachments/assets/6f84fc66-8317-43b7-a6ef-795d7420a331)
+
