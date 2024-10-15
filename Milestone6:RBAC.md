@@ -97,3 +97,7 @@ Edit the restricted user permission to use the new role, and now charlie cannot 
 ![image](https://github.com/user-attachments/assets/db5a31e0-69a6-4b43-be0c-86d32b250624)
 
 > This was also pretty simple. clone a role that has most of what you need, but edit one small setting in it, then edit the permissions to reflect the new role
+
+# Security Implications
+
+[]
