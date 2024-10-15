@@ -39,3 +39,9 @@ Go to Administration > Roles > Select the role you want to clone, then press "cl
 ![image](https://github.com/user-attachments/assets/6d13ba62-f386-45ed-961c-a98b5969c1ed)
 
 Edit the cloned role to remove power on and off functionality
+
+![image](https://github.com/user-attachments/assets/d647099b-a337-4981-91ca-c28472407ec7)
+
+Edit the restricted user permission to use the new role, and now charlie cannot power on or off a vm in that folder
+
+![image](https://github.com/user-attachments/assets/db5a31e0-69a6-4b43-be0c-86d32b250624)
