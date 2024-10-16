@@ -38,3 +38,5 @@ I then configured the new network adapters to use the addresses shown above for 
 
 I cloned my kali template to two new vms, naming them web01-name and web02-name respectively
 > I checked the options to power on the vm once it was created, and to alter the hardware configuration while I was setting it up. Then I connected the network card to the DMZ network so it would be connected to the proper network when it was turned on
+
+Once the vms were created, I went into each and assigned their IP addresses manually
