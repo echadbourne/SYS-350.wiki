@@ -6,6 +6,10 @@ Create two new switches and two new port groups for the new networks - DMZ and M
 
 ![{ED2F8760-7D6A-4AE3-8039-151E86040D1E}](https://github.com/user-attachments/assets/b34b48b9-ca32-48d7-bce0-7772c83b6ca3)
 
+I also had to add two new network adapters to my firewall
+
+![{14379C0C-63F9-4054-858C-AB08043CB8C0}](https://github.com/user-attachments/assets/8838cf1e-d188-4f5c-a048-f3b6aa74aecd)
+
 MGMT Network
  - 10.0.18.0/24
 
