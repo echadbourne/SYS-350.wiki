@@ -19,13 +19,15 @@ MGMT Network
 
 | Host | IP Address |
 | --- | --- |
-| Monitor01 | 10.0.18.1 |
-| Backup01 | 10.0.18.2 |
+| fw1 | 10.0.18.1 |
+| Monitor01 | 10.0.18.10 |
+| Backup01 | 10.0.18.20 |
 
 DMZ Network
  - 10.0.19.0/24
 
 | Host | IP Address |
 | --- | --- |
-| Web01 | 10.0.19.1 |
-| Web02 | 10.0.19.2 |
+| fw1 | 10.0.19.1 |
+| Web01 | 10.0.19.10 |
+| Web02 | 10.0.19.20 |
