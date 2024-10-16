@@ -46,3 +46,4 @@ Once the vms were created, I went into each and assigned their IP addresses manu
 
 Apache2 is already installed on kali (you can check with `sudo apt install apache2`)
  - Run it with `sudo service apache2 start`
+ - Check it's status with `sudo service apache2 status`
