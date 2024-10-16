@@ -68,4 +68,4 @@ I then set each ubuntu server up according to [[this|https://github.com/echadbou
 
 Next I had to set up the firewall rules. First I had to allow MGMT and DMZ access to the internet, which I did like so:
 
-![{F845E054-AB63-4420-9D67-0D7BD48EE7D5}](https://github.com/user-attachments/assets/ec3ffd42-3c4f-4742-90c8-1da62c33202a)
+![{731EFE28-0588-4ABB-8C15-15D14206E059}](https://github.com/user-attachments/assets/cb01decb-21e5-43f1-a255-61fbbf86bb34)
