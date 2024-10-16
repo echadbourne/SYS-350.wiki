@@ -52,3 +52,6 @@ The location that html files are read from is `/var/www/html` so I created a new
 
 ![{179F9DFD-D6CA-4325-8FED-5FFF20D6A3D2}](https://github.com/user-attachments/assets/f84aa980-4017-4ace-b221-f9306ba0fa49)
 
+> Here is the web01 webpage displayed on web02
+>
+> ![{52CC6C06-CED6-4CBC-93C0-4A675948C44F}](https://github.com/user-attachments/assets/f3b273c8-55aa-433c-b4aa-d98b2eda9fc4)
