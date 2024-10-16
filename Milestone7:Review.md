@@ -27,3 +27,10 @@ DMZ Network
 | fw1 | 10.0.19.1 |
 | Web01 | 10.0.19.10 |
 | Web02 | 10.0.19.20 |
+
+I then configured the new network adapters to use the addresses shown above for their respective interfaces, here are some screenshots for how I configured MGMT:
+
+![{0766F60C-C4D8-4BCD-8196-9E7B377D05E8}](https://github.com/user-attachments/assets/703c01d1-d778-4bfe-9a98-544bedb482ce)
+
+![{320F8795-0401-45A4-BE06-C847F580464C}](https://github.com/user-attachments/assets/6432e480-2aa5-4530-baf4-9f0d8e3c0c12)
+
