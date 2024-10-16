@@ -55,3 +55,10 @@ The location that html files are read from is `/var/www/html` so I created a new
 > Here is the web01 webpage displayed on web02
 >
 > ![{52CC6C06-CED6-4CBC-93C0-4A675948C44F}](https://github.com/user-attachments/assets/f3b273c8-55aa-433c-b4aa-d98b2eda9fc4)
+
+## MGMT
+
+Next was the management network, which involved cloning two vms from my ubuntu template. I did the same configurations as the kali servers, only changing the network adapter to the MGMT network
+
+![{444E53E8-8737-4283-884D-4C7803BE3FB4}](https://github.com/user-attachments/assets/dc853383-19e6-4d57-b839-04524c90c729)
+
