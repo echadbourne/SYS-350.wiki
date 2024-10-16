@@ -1,3 +1,6 @@
+General VM Networking
+ - 10.0.17.0/24
+
 | Host | IP Address |
 | --- | ---|
 | fw1 | 10.0.17.2 |
@@ -10,3 +13,19 @@
 | nested1 | 10.0.17.20 |
 | nested2 | 10.0.17.30 |
 | nested3 | 10.0.17.40 |
+
+MGMT Network
+ - 10.0.18.0/24
+
+| Host | IP Address |
+| --- | --- |
+| Monitor01 | 10.0.18.1 |
+| Backup01 | 10.0.18.2 |
+
+DMZ Network
+ - 10.0.19.0/24
+
+| Host | IP Address |
+| --- | --- |
+| Web01 | 10.0.19.1 |
+| Web02 | 10.0.19.2 |
