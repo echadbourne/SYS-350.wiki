@@ -47,3 +47,8 @@ Once the vms were created, I went into each and assigned their IP addresses manu
 Apache2 is already installed on kali (you can check with `sudo apt install apache2`)
  - Run it with `sudo service apache2 start`
  - Check it's status with `sudo service apache2 status`
+
+The location that html files are read from is `/var/www/html` so I created a new file, "hello.html," It looks like this:
+
+![{179F9DFD-D6CA-4325-8FED-5FFF20D6A3D2}](https://github.com/user-attachments/assets/f84aa980-4017-4ace-b221-f9306ba0fa49)
+
