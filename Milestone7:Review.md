@@ -62,3 +62,4 @@ Next was the management network, which involved cloning two vms from my ubuntu t
 
 ![{444E53E8-8737-4283-884D-4C7803BE3FB4}](https://github.com/user-attachments/assets/dc853383-19e6-4d57-b839-04524c90c729)
 
+I then set each ubuntu server up according to [[this|https://github.com/echadbourne/SYS-350/wiki/Milestone7:Review#mgmt-network]] configuration
