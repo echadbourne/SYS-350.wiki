@@ -34,3 +34,7 @@ I then configured the new network adapters to use the addresses shown above for 
 
 ![{320F8795-0401-45A4-BE06-C847F580464C}](https://github.com/user-attachments/assets/6432e480-2aa5-4530-baf4-9f0d8e3c0c12)
 
+## Web Servers
+
+I cloned my kali template to two new vms, naming them web01-name and web02-name respectively
+> I checked the options to power on the vm once it was created, and to alter the hardware configuration while I was setting it up. Then I connected the network card to the DMZ network so it would be connected to the proper network when it was turned on
