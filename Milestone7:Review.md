@@ -40,3 +40,4 @@ I cloned my kali template to two new vms, naming them web01-name and web02-name 
 > I checked the options to power on the vm once it was created, and to alter the hardware configuration while I was setting it up. Then I connected the network card to the DMZ network so it would be connected to the proper network when it was turned on
 
 Once the vms were created, I went into each and assigned their IP addresses manually
+> I could have set up DHCP but there were only gonna be two hosts in each new network, plus some of them are web servers that should have static IPs anyway, so it felt like an unnecessary step. Also, I realized that the DNS server was on a different network, so I left that blank for now since I don't yet know how that is supposed to work.
