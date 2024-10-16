@@ -63,3 +63,9 @@ Next was the management network, which involved cloning two vms from my ubuntu t
 ![{444E53E8-8737-4283-884D-4C7803BE3FB4}](https://github.com/user-attachments/assets/dc853383-19e6-4d57-b839-04524c90c729)
 
 I then set each ubuntu server up according to [[this|https://github.com/echadbourne/SYS-350/wiki/Milestone7:Review#mgmt-network]] configuration
+
+## Firewall Configuration
+
+Next I had to set up the firewall rules. First I had to allow MGMT and DMZ access to the internet, which I did like so:
+
+![{F845E054-AB63-4420-9D67-0D7BD48EE7D5}](https://github.com/user-attachments/assets/ec3ffd42-3c4f-4742-90c8-1da62c33202a)
