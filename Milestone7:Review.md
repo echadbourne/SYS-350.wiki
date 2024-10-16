@@ -10,7 +10,7 @@ I also had to add two new network adapters to my firewall
 
 ![{14379C0C-63F9-4054-858C-AB08043CB8C0}](https://github.com/user-attachments/assets/8838cf1e-d188-4f5c-a048-f3b6aa74aecd)
 
-MGMT Network
+### MGMT Network
  - 10.0.18.0/24
 
 | Host | IP Address |
@@ -19,7 +19,7 @@ MGMT Network
 | Monitor01 | 10.0.18.10 |
 | Backup01 | 10.0.18.20 |
 
-DMZ Network
+### DMZ Network
  - 10.0.19.0/24
 
 | Host | IP Address |
