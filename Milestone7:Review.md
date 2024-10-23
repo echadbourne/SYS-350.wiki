@@ -69,3 +69,11 @@ I then set each ubuntu server up according to [[this|https://github.com/echadbou
 Next I had to set up the firewall rules. First I had to allow MGMT and DMZ access to the internet, which I did like so:
 
 ![{731EFE28-0588-4ABB-8C15-15D14206E059}](https://github.com/user-attachments/assets/cb01decb-21e5-43f1-a255-61fbbf86bb34)
+
+> Here's what the firewall rules look like for MGMT and DMZ
+>
+> ![{D9759F60-877C-4E70-908E-F380A6FE64CE}](https://github.com/user-attachments/assets/26da2b96-bfee-4f89-84e0-6378e59f6ce9)
+>
+> ![{CC8B5874-7619-421E-B8EF-581BBAEB2B7B}](https://github.com/user-attachments/assets/95889c34-ee11-4a21-bf2b-b5584d8c7473)
+>
+> I had some trouble with these allowing mgmt and dmz to interact with the internet, basically I just needed to edit one of my rules to say DMZ/MGMT to anywhere got a pass
