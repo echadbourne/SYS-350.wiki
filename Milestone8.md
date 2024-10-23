@@ -14,3 +14,11 @@ Proceed with Ubuntu Installation, select the largest disk
 I set the hostname to super5, and my username is firstname.lastname
 
 ![{9BDFECAF-C5AF-46E7-8F37-5C0061FDB442}](https://github.com/user-attachments/assets/79161824-667b-4091-870b-c308de7dac59)
+
+I then set up the ip information like so:
+
+![{F67A9828-F8B4-46A2-8A4E-548DC79A898B}](https://github.com/user-attachments/assets/055c87c8-6542-4cb5-b091-1b36542135e8)
+
+And set up Chrome Remote Desktop on my super by following the "set up via SSH" Instructions and tying it to my school google account
+
+
