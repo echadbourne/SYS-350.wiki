@@ -43,3 +43,6 @@ Then initialize the installation:
 How it looked during the process:
 
 <img width="973" alt="Screenshot 2024-10-24 at 12 08 26 PM" src="https://github.com/user-attachments/assets/7edcb279-352d-4f08-a21e-f48cfe4a1f4c">
+
+Once that finishes, the web interface for openstack can be accessed at http://10.20.20.1
+ - The password for the admin account can be obtained with `sudo snap get microstack config.credentials.keystone-password`
