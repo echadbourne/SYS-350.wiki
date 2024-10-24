@@ -46,3 +46,11 @@ How it looked during the process:
 
 Once that finishes, the web interface for openstack can be accessed at http://10.20.20.1
  - The password for the admin account can be obtained with `sudo snap get microstack config.credentials.keystone-password`
+
+If you navigate to the images tab on the right, you can see that there is an image (called cirros). You can open an instance of that image like so:
+
+ - `microstack launch cirros --name test`
+
+The output of that command, once finished, will tell you how to access it once it is up
+
+> When I tried to ssh into my cirros instance it gave me an error saying the connection was refused. Everything else says it works though so I'm gonna worry about that another time.
