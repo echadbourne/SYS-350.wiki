@@ -1,3 +1,5 @@
+## Setup
+
 Create an Ubuntu bootable media with Rufus, plug in, navigate to the IPMI address (defined in the spreadsheet) and open the HTML5 interface
 
 Remote Control > iKVM/HTML5
@@ -15,10 +17,25 @@ I set the hostname to super5, and my username is firstname.lastname
 
 ![{9BDFECAF-C5AF-46E7-8F37-5C0061FDB442}](https://github.com/user-attachments/assets/79161824-667b-4091-870b-c308de7dac59)
 
+> Turns out chrome remote desktop doesn't like names with special characters in it so I had to make a new user called [firstletter]lastname
+
 I then set up the ip information like so:
 
 ![{F67A9828-F8B4-46A2-8A4E-548DC79A898B}](https://github.com/user-attachments/assets/055c87c8-6542-4cb5-b091-1b36542135e8)
 
 And set up Chrome Remote Desktop on my super by following the "set up via SSH" Instructions and tying it to my school google account
 
+> I had some problems with this because it was opening a special session that did not have all of the customization options or the taskbar. I found that if you select "ubuntu" when choosing the session it opens up normally, whereas the default gives you a limited session. I suspect this is ubuntu trying to be smart but I find it annoying. What's the point?
 
+## Installing OpenStack
+
+Install microstack with the following command:
+
+`sudo snap install microstack --devmode --beta`
+
+When the installation is finished, it will display: `microstack (beta) ussuri from Canonical✓ installed`
+
+Then initialize the installation:
+
+`sudo microstack init --auto --control`
+ - This will take 15-20 minutes
