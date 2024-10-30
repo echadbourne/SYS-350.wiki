@@ -47,7 +47,7 @@ How it looked during the process:
 Once that finishes, the web interface for openstack can be accessed at http://10.20.20.1
  - The password for the admin account can be obtained with `sudo snap get microstack config.credentials.keystone-password`
 
-> I changed this password to be the same as the rest of my admin passwords because I'm not copying that stupid string every time I have to log in
+> I changed this password to be the same as the rest of my admin passwords because I'm not copying that stupid string every time I have to log in. I then I had to change the password in openstack with `sudo snap set microstack config.credentials.keystone-password=[type password here]`
 
 If you navigate to the images tab on the right, you can see that there is an image (called cirros). You can open an instance of that image like so:
 
