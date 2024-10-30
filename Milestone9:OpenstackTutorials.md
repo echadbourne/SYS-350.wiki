@@ -99,4 +99,22 @@ Create and list all users
 
 Create and list groups
  - `microstack.openstack group create --domain mydomain mygroup`
- - `microstack.openstack group list`
+ - `microstack.openstack group list --domain mydomain`
+
+<img width="819" alt="Screenshot 2024-10-30 at 6 01 04 PM" src="https://github.com/user-attachments/assets/f7163576-3416-4647-bcd5-a819105890ac">
+
+Manage and users through the web ui
+ - Identity > Users
+ - Identity > Groups
+
+<img width="717" alt="Screenshot 2024-10-30 at 6 03 44 PM" src="https://github.com/user-attachments/assets/62afc302-4a78-49f6-9bdf-2e8b21be3adb">
+
+<img width="718" alt="Screenshot 2024-10-30 at 6 04 09 PM" src="https://github.com/user-attachments/assets/6b09efbe-e92a-4089-aadf-0bfefaaf6790">
+
+Add a user to a group and assign the member role to a group in a project:
+ - `microstack.openstack group add user --group-domain mydomain --user-domain mydomain mygroup myuser`
+ - `microstack.openstack role add --project myproject --project-domain mydomain --group mygroup --group-domain mydomain member`
+
+Assign roles to a user in the domain
+ - `microstack.openstack role add --project myproject --project-domain mydomain --user admin --user-domain mydomain member`
+ - `microstack.openstack role add --project myproject --project-domain mydomain --user admin --user-domain mydomain admin`
