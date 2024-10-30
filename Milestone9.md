@@ -59,3 +59,26 @@ List all the flavors with `microstack.openstack flavor list`
 ![{122BF201-518F-466A-A8C8-AA337E048B2C}](https://github.com/user-attachments/assets/3bbff7c8-e054-491f-a90c-c6d01114fe23)
 
 Through the web ui you can manage images by going to admin > compute > flavors
+
+![{730C35F4-924B-469B-8C6A-1E9E9037DA60}](https://github.com/user-attachments/assets/ed4714f5-399d-4820-9404-38170d169f97)
+
+![{E39E8101-2F1C-4B84-91B1-8E8D16547368}](https://github.com/user-attachments/assets/cb9247f3-0870-4956-b1d9-a803ede97575)
+
+# Tutorial 6: Identities
+
+Create a new domain with `microstack.openstack domain create mydomain`, list active domains with `microstack.openstack domain list`
+
+![{907C6E68-7C95-48EB-989F-9C0EB8C21428}](https://github.com/user-attachments/assets/1c906a19-37d7-4793-9bb7-dd81763028dd)
+
+Create a domain user `microstack.openstack user create --domain mydomain --password admin admin` and add them to a role with `microstack.openstack role add --domain mydomain --user-domain mydomain --user admin admin`
+
+![{8137CEA7-5824-45D7-9062-2440C9770B63}](https://github.com/user-attachments/assets/29f3e7ca-ba2a-4132-90bf-d79f16147bee)
+
+Create a role called _member_ and list all roles with the following:
+ - `microstack.openstack role create _member_`
+ - `microstack.openstack role list`
+
+![{C382B575-BBBD-40E1-8A2D-4A067FB4EA21}](https://github.com/user-attachments/assets/b28d5ec2-0b0f-443a-97d9-1a21bc224aed)
+
+Stopped at section 4
+
