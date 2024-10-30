@@ -80,5 +80,18 @@ Create a role called _member_ and list all roles with the following:
 
 ![{C382B575-BBBD-40E1-8A2D-4A067FB4EA21}](https://github.com/user-attachments/assets/b28d5ec2-0b0f-443a-97d9-1a21bc224aed)
 
-Stopped at section 4
+Create a project and list all projects
+ - `microstack.openstack project create --domain mydomain myproject`
+ - `microstack.openstack project list --domain mydomain`
+
+<img width="860" alt="Screenshot 2024-10-30 at 5 49 58 PM" src="https://github.com/user-attachments/assets/00d37387-4292-46bf-a460-7cbd52d0b853">
+
+Create projects with the web ui
+ - Identity > projects, click create projects
+
+<img width="716" alt="Screenshot 2024-10-30 at 5 52 17 PM" src="https://github.com/user-attachments/assets/cf8cf74b-f667-4c45-a779-acbc6ed8b347">
+
+Create and list all users
+ - `microstack.openstack user create --domain mydomain --password mypassword myuser`
+ - `microstack.openstack user list --domain mydomain`
 
