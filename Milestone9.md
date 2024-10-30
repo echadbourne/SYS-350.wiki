@@ -28,3 +28,21 @@ I don't have a screenshot of my output since it would show my password but this 
 
 
 # Tutorial 5: Templates
+
+Download the image from this page: https://ubuntu.com/tutorials/manage-instance-templates-including-images-and-flavors#2-manage-images
+
+Upload it to the openstack server with:
+
+ - `openstack image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/focal-server-cloudimg-amd64-disk-kvm.img --private ubuntu-focal`
+
+This allows for 8gb minimum disk size and 512gb minimum RAM
+
+Then list the images
+
+![{75002D17-A478-4FD9-9245-70C5ACEF8E34}](https://github.com/user-attachments/assets/680b2cc4-9f67-4593-a7a2-d5f121c63435)
+
+You can do the same thing with the web ui
+
+Go to project > compute > images, and create a new image
+
+![{E9F9DCBF-A045-4ADC-8D1D-57FCE69B759A}](https://github.com/user-attachments/assets/98e985a9-a987-47e1-ad9e-9f6989bd02e7)
