@@ -46,3 +46,12 @@ You can do the same thing with the web ui
 Go to project > compute > images, and create a new image
 
 ![{E9F9DCBF-A045-4ADC-8D1D-57FCE69B759A}](https://github.com/user-attachments/assets/98e985a9-a987-47e1-ad9e-9f6989bd02e7)
+
+![{7ADBE661-794E-4F2C-8B6C-5880D3BCC890}](https://github.com/user-attachments/assets/a4ebaae8-d451-4490-bc1f-b48293e9ed91)
+
+You can also create new flavors with open stack, you can run this command to make a new flavor with 1GB ram, 10 gb disk space, and 1 cpu
+ - `microstack.openstack flavor create --ram 1024 --disk 10 --vcpus 1 myflavor`
+
+![{B6AF7E08-3BCA-47FC-B127-1899126DDCA3}](https://github.com/user-attachments/assets/9bd4595b-c06c-4e56-95d6-2b4420424cce)
+
+List all the flavors with `microstack.openstack flavor list`
