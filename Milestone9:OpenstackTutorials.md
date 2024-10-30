@@ -95,3 +95,8 @@ Create and list all users
  - `microstack.openstack user create --domain mydomain --password mypassword myuser`
  - `microstack.openstack user list --domain mydomain`
 
+<img width="1028" alt="Screenshot 2024-10-30 at 5 57 07 PM" src="https://github.com/user-attachments/assets/d8e3a5f1-55d1-4062-90f2-a677ed8d4831">
+
+Create and list groups
+ - `microstack.openstack group create --domain mydomain mygroup`
+ - `microstack.openstack group list`
