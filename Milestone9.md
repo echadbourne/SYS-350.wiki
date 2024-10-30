@@ -55,3 +55,7 @@ You can also create new flavors with open stack, you can run this command to mak
 ![{B6AF7E08-3BCA-47FC-B127-1899126DDCA3}](https://github.com/user-attachments/assets/9bd4595b-c06c-4e56-95d6-2b4420424cce)
 
 List all the flavors with `microstack.openstack flavor list`
+
+![{122BF201-518F-466A-A8C8-AA337E048B2C}](https://github.com/user-attachments/assets/3bbff7c8-e054-491f-a90c-c6d01114fe23)
+
+Through the web ui you can manage images by going to admin > compute > flavors
