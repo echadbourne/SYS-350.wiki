@@ -103,7 +103,7 @@ Create and list groups
 
 <img width="819" alt="Screenshot 2024-10-30 at 6 01 04 PM" src="https://github.com/user-attachments/assets/f7163576-3416-4647-bcd5-a819105890ac">
 
-Manage and users through the web ui
+Manage grouand users through the web ui
  - Identity > Users
  - Identity > Groups
 
@@ -115,6 +115,8 @@ Add a user to a group and assign the member role to a group in a project:
  - `microstack.openstack group add user --group-domain mydomain --user-domain mydomain mygroup myuser`
  - `microstack.openstack role add --project myproject --project-domain mydomain --group mygroup --group-domain mydomain member`
 
-Assign roles to a user in the domain
+Assign roles to a user in the domain (finishing setting up the domain user)
  - `microstack.openstack role add --project myproject --project-domain mydomain --user admin --user-domain mydomain member`
  - `microstack.openstack role add --project myproject --project-domain mydomain --user admin --user-domain mydomain admin`
+
+# Tutorial 7: Tenancy
