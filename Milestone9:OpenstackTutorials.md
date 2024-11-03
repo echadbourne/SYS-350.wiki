@@ -120,3 +120,12 @@ Assign roles to a user in the domain (finishing setting up the domain user)
  - `microstack.openstack role add --project myproject --project-domain mydomain --user admin --user-domain mydomain admin`
 
 # Tutorial 7: Tenancy
+
+This seems to be going over everything we've already learned from another perspective, so I will summarize:
+
+Openstack supports multi-tenancy, which is the ability to manage multiple organizations within the form of domains, and multiple subsets of organizations in the form of projects. This allows users within a domain to only see and manage their own domain, and does not allow them to see the domains of other organizations.
+
+I was not able to log in as "myuser" but we also learned how to create a list keypairs:
+ - `microstack.openstack keypair create --private-key ./mykeypair.pem --type ssh mykeypair`
+ - `microstack.openstack keypair list`
+
