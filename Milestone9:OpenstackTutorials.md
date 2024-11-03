@@ -129,3 +129,27 @@ I was not able to log in as "myuser" but we also learned how to create a list ke
  - `microstack.openstack keypair create --private-key ./mykeypair.pem --type ssh mykeypair`
  - `microstack.openstack keypair list`
 
+# Tutorial 8: Networking
+
+> From here on out I am not doing all of this because I don't want to set up a whole redundant network
+
+You can view your network topology in Project > Network > Network Topology
+
+![image](https://github.com/user-attachments/assets/bd45f7b5-8abb-459c-ac21-335d333586eb)
+
+You can create and list networks and subnets with the following commands:
+ - `microstack.openstack network create mynetwork`
+ - `microstack.openstack network list`
+
+ - `microstack.openstack subnet create --network mynetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 mysubnet`
+ - `microstack.openstack subnet list`
+
+You can also do all of this in Project > Network > Network topology
+
+To create and manage routers, use the following command:
+ - `microstack.openstack router create myrouter`
+ - `microstack.openstack router list`
+ - `microstack.openstack router set --external-gateway external-network myrouter` - sets the external gateway network for the router
+ - `microstack.openstack router add subnet myrouter mysubnet` - adds the router to a subnet
+
+This can also be done in Project > Network Topology > Routers
