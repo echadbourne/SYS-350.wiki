@@ -204,3 +204,4 @@ After this you should be able to ssh into the instance
 To delete instances:
  - `microstack.openstack server delete myinstance-2`
 
+This can also be done in Project > Compute > Instances > Actions, delete instance
