@@ -152,4 +152,55 @@ To create and manage routers, use the following command:
  - `microstack.openstack router set --external-gateway external-network myrouter` - sets the external gateway network for the router
  - `microstack.openstack router add subnet myrouter mysubnet` - adds the router to a subnet
 
-This can also be done in Project > Network Topology > Routers
+This can also be done in Project > Network > Routers
+
+Allocate and list floating ips:
+ - `microstack.openstack floating ip create external-network`
+ - `microstack.openstack floating ip list`
+
+This can also be done in Project > Network > Floating IPs
+
+Manage Security groups:
+ - `microstack.openstack security group create mysecuritygroup`
+ - `microstack.openstack security group list`
+ - `microstack.openstack security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol tcp --ingress mysecuritygroup` - adds a rule to the security group
+ - `microstack.openstack security group rule list mysecuritygroup` - list all rules in the security group
+
+This can also be done in Project > Network > Security Groups
+
+# Tutorial 9: Instances
+
+Launch and list instances
+ - `microstack.openstack server create --flavor myflavor --image ubuntu --network mynetwork --key-name mykeypair --min 2 --max 2 myinstance`
+ - `microstack.openstack server list`
+
+This can also be done in Project > Compute > Instances
+
+Associate a floating ip:
+
+ - `IP=$(microstack.openstack floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')`
+ - `microstack.openstack server add floating ip myinstance-1 $IP`
+
+This can also be done in Project > Compute > Instances > Action on the instance
+
+Attach a security group
+
+Start by modifying the permissions in the keypair file
+ - `chmod 0400 ~/Downloads/mykeypair.pem`
+
+If you attempt to ssh, like so:
+ - `IP=$(microstack.openstack floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')`
+ - `ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP`
+
+**It will time out**
+
+This is because the default security group does not allow ssh connections. Attach a security group:
+ - `microstack.openstack server add security group myinstance-1 mysecuritygroup`
+
+This can also be done in Project > Compute > Instances > Actions, Edit Security Groups
+
+After this you should be able to ssh into the instance
+
+To delete instances:
+ - `microstack.openstack server delete myinstance-2`
+
