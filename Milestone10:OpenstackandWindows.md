@@ -84,3 +84,11 @@ Navigate to the virtio-win CDROM and run "virtio-win-gt-x64" to install the driv
 ![{06155985-9C3D-47D0-9E68-4CFF90584FEB}](https://github.com/user-attachments/assets/18086fe3-185a-4761-9a64-e24960b39436)
 
 > It asked for a restart here so I restarted it
+
+Install chrome, I had to download the chromesetup.exe from the class file server and run it
+
+I then downloaded and ran the cloudbase setup file. I kept everything default, and used these options in the configuration options
+
+![{E1F42299-52F9-4B6A-8E51-0DFA6D4E759C}](https://github.com/user-attachments/assets/bcb740a9-73b7-4898-b5de-455091c87bbb)
+
+I then clicked the two checkboxes at the end of the installer, clicked finish, and let the sysprep do its thing.
