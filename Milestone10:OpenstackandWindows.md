@@ -58,3 +58,11 @@ Set the NIC device model to virtio
 ![{FA165048-2BC3-4C75-9697-1373EAE57914}](https://github.com/user-attachments/assets/492c48bf-f797-4468-86dd-063145dbd763)
 
 **Begin the Installation**
+
+## Windows Installation
+
+Go through the setup, select standard desktop experience, when it asks for a disk click load drivers > ok, make sure to select "2k19" on the drivers window
+
+![{22AF624D-C939-4EF9-BF6C-C31E657C7ECE}](https://github.com/user-attachments/assets/002801c6-0802-4ce6-a88b-93f3b30837da)
+
+Select the 25GB drive, and finish the install.
