@@ -77,4 +77,10 @@ Allow remote desktop in the firewall with the powershell command: `Enable-NetFir
 
 ![{E7B41D75-E8F9-4AFE-B69D-CB050B5E6179}](https://github.com/user-attachments/assets/e19d397c-44e9-4ae3-8a2e-ac86f4d46dad)
 
-Install drivers
+### Install drivers
+
+Navigate to the virtio-win CDROM and run "virtio-win-gt-x64" to install the drivers, and "virtio-win-guest-tools" for the guest tools
+
+![{06155985-9C3D-47D0-9E68-4CFF90584FEB}](https://github.com/user-attachments/assets/18086fe3-185a-4761-9a64-e24960b39436)
+
+> It asked for a restart here so I restarted it
