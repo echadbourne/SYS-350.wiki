@@ -1,0 +1,60 @@
+Enable ip forwarding:
+ - Update the value `sudo sysctl -w net.ipv4.ip_forward=1`
+ - Make this persistent upon restart
+   - Go to `sudo nano /etc/sysctl.conf`
+   - Uncomment `net.ipv4.ip_forward = 1`
+
+Install kvm
+ - `sudo apt install qemu-kvm libvirt-daemon-system bridge-utils virtinst virt-manager`
+> Originally this command also had `libvert-clients` in it but that package was not found so I had to remove that
+ - check if the service is active with `sudo systemctl is-active.` It is okay if it returns inactive, we just want to check if the command works
+> It returned active for me
+
+Add your ubuntu user to the libvirt group
+ - `sudo usermod –a –G libvirt [user_name]`
+
+Relog, then open the virtual machine manager with `sudo virt-manager`
+
+![{4E1EFFAB-CAB1-44B0-B1C1-FE8F4F845FF6}](https://github.com/user-attachments/assets/95b75142-f3d3-41ca-8c39-cd2b23746345)
+
+Download the VirtIO drivers and windows iso, and move them to `/var/lib/libvirt/images`
+
+Make sure virt-manager is open, and go to file > new vm
+ - Select the ISO option, and browse to the windows ISO. Make sure to change the operating system to Microsoft Windows Server 2019, not 2022
+> I had to delete the autodetected one and retype the name and click the right one to get it to stay
+
+![{8A90C2D7-514C-48C5-8582-CCEDF04C7B01}](https://github.com/user-attachments/assets/93c3759e-271a-4cf1-add5-002e9232e507)
+
+Set the memory and CPU
+
+![{546D5695-F07A-4823-B04D-85E3945E5CBB}](https://github.com/user-attachments/assets/c67455e4-9ba9-49a0-8877-90c14e1ba701)
+
+Create a new storage volume in the `/var/lib/libvirt/images` directory with the following settings
+
+![{DC5D2FDD-EEE5-42A3-A857-8AC9BCA6EE57}](https://github.com/user-attachments/assets/427f4b2a-84e1-4b8c-a4a9-d6be4ce1bd6e)
+
+![{4C8E35A4-2006-4460-AEF9-FA8DC38D7DDF}](https://github.com/user-attachments/assets/42716bb1-5e71-472a-bb50-4f360030cf07)
+
+Change the SCSI disk to VirtIO
+
+![{8F121335-195E-4F3B-90FC-6DEA93D4A6F5}](https://github.com/user-attachments/assets/af8203d2-ce77-44a4-b472-2c71e66cfb5b)
+
+> Make sure to click apply, this button was originally off the screen for me
+
+I also decided to make a new disk with the "add hardware" button. I made it 10 GB, as per the tutorial
+
+![{F0F9883D-D7AB-4C38-8516-1666EF443A29}](https://github.com/user-attachments/assets/2d690838-34a3-46e3-af9d-89497e644113)
+
+Make sure the SATA cdrom 1 device points to the windows iso
+
+![{0989994E-C35A-4BFD-8135-B32DD65DF541}](https://github.com/user-attachments/assets/df9dd795-b939-492e-8dcc-8a0992b94e19)
+
+Create a new sata cdrom that points to the virtio driver
+
+![{6C2DBC90-2AFA-48D5-8E61-20A90542FAF5}](https://github.com/user-attachments/assets/199d1372-e4a9-4b81-9924-e63b29e91170)
+
+Set the NIC device model to virtio
+
+![{FA165048-2BC3-4C75-9697-1373EAE57914}](https://github.com/user-attachments/assets/492c48bf-f797-4468-86dd-063145dbd763)
+
+**Begin the Installation**
