@@ -66,3 +66,15 @@ Go through the setup, select standard desktop experience, when it asks for a dis
 ![{22AF624D-C939-4EF9-BF6C-C31E657C7ECE}](https://github.com/user-attachments/assets/002801c6-0802-4ce6-a88b-93f3b30837da)
 
 Select the 25GB drive, and finish the install.
+
+Let the computer reboot, use `sconfig` to do the following
+ - Set the time zone to eastern
+ - Update the os (optional)
+ - Set updates to manual
+
+Allow remote desktop in the firewall with the powershell command: `Enable-NetFirewallRule -name RemoteDesktop-UserMode-In-TCP`
+ - `Set-ExecutionPolicy Unrestricted`
+
+![{E7B41D75-E8F9-4AFE-B69D-CB050B5E6179}](https://github.com/user-attachments/assets/e19d397c-44e9-4ae3-8a2e-ac86f4d46dad)
+
+Install drivers
