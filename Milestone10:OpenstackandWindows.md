@@ -95,4 +95,4 @@ I then clicked the two checkboxes at the end of the installer, clicked finish, a
 
 ## Image Import
 
-Start by creating a network and corresponding subnet called sys350. I created
+Start by creating a network and corresponding subnet called sys350. I created a 10.0.17.0/24 network, with a gateway of 10.0.17.1.
