@@ -100,3 +100,8 @@ Start by creating a network and corresponding subnet called sys350. I created a 
 <img width="716" alt="Screenshot 2024-11-07 at 11 31 58 AM" src="https://github.com/user-attachments/assets/25cfb612-7448-415c-88e2-4a44cf1d81d9">
 
 The ip allocation is 10.0.17.100,10.0.17.254
+
+Create a new interface on the router for the sys350 subnet
+
+<img width="712" alt="Screenshot 2024-11-07 at 11 39 01 AM" src="https://github.com/user-attachments/assets/ffd6c7ea-b0b7-4f68-9700-a78d3d6eed31">
+
