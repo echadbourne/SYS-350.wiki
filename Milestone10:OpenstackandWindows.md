@@ -99,4 +99,4 @@ Start by creating a network and corresponding subnet called sys350. I created a 
 
 <img width="716" alt="Screenshot 2024-11-07 at 11 31 58 AM" src="https://github.com/user-attachments/assets/25cfb612-7448-415c-88e2-4a44cf1d81d9">
 
-<img width="717" alt="Screenshot 2024-11-07 at 11 34 00 AM" src="https://github.com/user-attachments/assets/ad83ab14-8e0a-4f8c-9128-c804318da692">
+The ip allocation is 10.0.17.100,10.0.17.254
