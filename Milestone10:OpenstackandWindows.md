@@ -92,3 +92,7 @@ I then downloaded and ran the cloudbase setup file. I kept everything default, a
 ![{E1F42299-52F9-4B6A-8E51-0DFA6D4E759C}](https://github.com/user-attachments/assets/bcb740a9-73b7-4898-b5de-455091c87bbb)
 
 I then clicked the two checkboxes at the end of the installer, clicked finish, and let the sysprep do its thing.
+
+## Image Import
+
+Start by creating a network and corresponding subnet called sys350. I created
