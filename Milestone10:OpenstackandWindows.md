@@ -121,4 +121,4 @@ Change ownership of the file
 
 Import it to openstack
 
-<img width="848" alt="Screenshot 2024-11-12 at 10 36 27 AM" src="https://github.com/user-attachments/assets/f9c298f9-eb90-457b-9501-755377262091">
+<img width="843" alt="Screenshot 2024-11-12 at 10 40 58 AM" src="https://github.com/user-attachments/assets/7315b6ce-8044-4614-814c-1e9d6a18f02f">
