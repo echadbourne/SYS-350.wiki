@@ -107,4 +107,6 @@ Create a new interface on the router for the sys350 subnet
 
 <img width="722" alt="Screenshot 2024-11-07 at 11 40 20 AM" src="https://github.com/user-attachments/assets/ea1dbdbd-43e8-433d-8f58-81168eceb38f">
 
-Do keypair
+Create new keypair
+
+<img width="734" alt="Screenshot 2024-11-12 at 10 08 07 AM" src="https://github.com/user-attachments/assets/427bba4c-ea1e-4fbe-84ba-5ad45bedd796">
