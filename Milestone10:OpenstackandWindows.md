@@ -122,3 +122,29 @@ Change ownership of the file
 Import it to openstack
 
 <img width="843" alt="Screenshot 2024-11-12 at 10 40 58 AM" src="https://github.com/user-attachments/assets/7315b6ce-8044-4614-814c-1e9d6a18f02f">
+
+Success!
+
+<img width="1339" alt="Screenshot 2024-11-12 at 10 59 29 AM" src="https://github.com/user-attachments/assets/7836b059-290e-44f4-bdaf-6519b26a5a44">
+
+Flavor created for the new instance
+
+<img width="989" alt="Screenshot 2024-11-12 at 11 03 40 AM" src="https://github.com/user-attachments/assets/5be8510b-a00a-4b7b-b566-0488128a088c">
+
+Instance created
+
+<img width="1383" alt="Screenshot 2024-11-12 at 11 18 26 AM" src="https://github.com/user-attachments/assets/db930270-98f4-4d71-8a3d-674382aa06e7">
+
+Security group applied
+
+<img width="1070" alt="Screenshot 2024-11-12 at 11 18 53 AM" src="https://github.com/user-attachments/assets/134ba55f-0439-4bf0-8b7d-2b5fa5e83f90">
+
+Security group rules (no idea if these are right)
+
+<img width="1226" alt="Screenshot 2024-11-12 at 11 19 07 AM" src="https://github.com/user-attachments/assets/30befd07-2622-4237-9d5f-276bccd5419c">
+
+Floating IP allocation
+
+<img width="982" alt="Screenshot 2024-11-12 at 11 25 38 AM" src="https://github.com/user-attachments/assets/caabf743-bda1-473b-8002-d54baa8e2a4b">
+
+> As I understand it, this allocates an IP that can be accessed from outside of the SYS350 network, aka via our super, which is acting as a router for the sys350 internal network. the sys350 network is being hosted "inside" the super via openstack, and we need floating ips like the 20.20.20.1 to access things inside. This is separate from the WAN the super is also on alongside other supers.
