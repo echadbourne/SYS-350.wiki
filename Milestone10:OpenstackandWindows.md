@@ -110,3 +110,15 @@ Create a new interface on the router for the sys350 subnet
 Create new keypair
 
 <img width="734" alt="Screenshot 2024-11-12 at 10 08 07 AM" src="https://github.com/user-attachments/assets/427bba4c-ea1e-4fbe-84ba-5ad45bedd796">
+
+New floating IPs
+
+<img width="912" alt="Screenshot 2024-11-12 at 10 09 46 AM" src="https://github.com/user-attachments/assets/db914892-ee7f-496f-b5c4-8a16f424304e">
+
+Change ownership of the file
+
+<img width="597" alt="Screenshot 2024-11-12 at 10 33 20 AM" src="https://github.com/user-attachments/assets/96b17b54-5449-4d16-b8d3-3e5a46559cff">
+
+Import it to openstack
+
+<img width="848" alt="Screenshot 2024-11-12 at 10 36 27 AM" src="https://github.com/user-attachments/assets/f9c298f9-eb90-457b-9501-755377262091">
