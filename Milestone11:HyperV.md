@@ -3,3 +3,14 @@
 Start by creating Windows Server 2019 bootable media with rufus
 
 ![image](https://github.com/user-attachments/assets/72bdd20e-782c-448d-9ca4-c6f2a951a5b1)
+
+> (This took a long time)
+
+Plug the USB into the server, and power cycle the server (and spam f11)
+
+Select the UEFI USB 2.0 option
+
+![image](https://github.com/user-attachments/assets/e308fdd9-deb8-4e02-9ed5-0c0efe5e9d32)
+
+Using the windows installer, delete all of the partitions and select the largest drive to install Windows on
+
