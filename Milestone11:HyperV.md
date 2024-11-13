@@ -26,3 +26,4 @@ I then used the roles and features wizard to install Hyper-V on the server
 
 I used all the defaults and selected the adapter listed as "Ethernet 8" for the first virtual switch, as it was the only one there. I assume this is Eth0, since this is the only one with a connection.
 
+It then asked for a restart, so I did that.
