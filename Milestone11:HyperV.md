@@ -14,3 +14,15 @@ Select the UEFI USB 2.0 option
 
 Using the windows installer, delete all of the partitions and select the largest drive to install Windows on
 
+Wait for windows to install, set an admin password, and remove the installation media when it reboots
+
+## Hyper-V
+
+I had a second storage drive, so I used Disk Management to create a new simple volume and make all the space a storage drive.
+
+I then used the roles and features wizard to install Hyper-V on the server 
+
+![image](https://github.com/user-attachments/assets/b3b201d2-030b-42cc-8fe0-bffec446ea56)
+
+I used all the defaults and selected the adapter listed as "Ethernet 8" for the first virtual switch, as it was the only one there. I assume this is Eth0, since this is the only one with a connection.
+
