@@ -31,3 +31,7 @@ It then asked for a restart, so I did that.
 > At this point I decided to install Google Chrome and Chrome Remote Desktop so that I can work on this stuff from elsewhere. I figured I should be able to do everything from Chrome Remote Desktop at this point. This involved downloading google chrome from the class file server and running through the chrome remote desktop installer for the 100th time.
 
 > I also forgot to change the hostname so I did that and restarted again
+
+Once Hyper-V was installed I could open the Hyper-V Manager, open the virtual switch manager, rename the existing virtual switch, and create two internal virtual switches
+
+![image](https://github.com/user-attachments/assets/176eb0bf-a8a8-44a7-9b73-abb14f9475d6)
