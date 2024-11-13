@@ -28,4 +28,4 @@ I used all the defaults and selected the adapter listed as "Ethernet 8" for the 
 
 It then asked for a restart, so I did that.
 
-> At this point I decided to install Google Chrome and Chrome Remote Desktop so that I can work on this stuff from elsewhere. I figured I should be able to do everything from Chrome Remote Desktop at this point.
+> At this point I decided to install Google Chrome and Chrome Remote Desktop so that I can work on this stuff from elsewhere. I figured I should be able to do everything from Chrome Remote Desktop at this point. This involved downloading google chrome from the class file server and running through the chrome remote desktop installer for the 100th time.
