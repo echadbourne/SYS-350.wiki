@@ -148,3 +148,21 @@ Floating IP allocation
 <img width="982" alt="Screenshot 2024-11-12 at 11 25 38 AM" src="https://github.com/user-attachments/assets/caabf743-bda1-473b-8002-d54baa8e2a4b">
 
 > As I understand it, this allocates an IP that can be accessed from outside of the SYS350 network, aka via our super, which is acting as a router for the sys350 internal network. the sys350 network is being hosted "inside" the super via openstack, and we need floating ips like the 20.20.20.1 to access things inside. This is separate from the WAN the super is also on alongside other supers.
+
+Next I had to ping the floating IP for the VM. This didn't work initially, because the windows firewall automatically had pings to the computer disabled, so I had to go and enable "File and Printer Sharing (Echo Request - ICMP)" For both outbound and inbound on the windows firewall, then it worked.
+
+![{6C962C48-D857-44F8-99AC-3A03FDF5FF51}](https://github.com/user-attachments/assets/29456f6c-447e-464b-98a3-b845b346cbe5)
+
+![{FE16D9A1-E042-4A22-B3AE-092B75FECBF8}](https://github.com/user-attachments/assets/34e4871b-64cf-41bb-86be-68fb0d56bb60)
+
+I then installed remmina with `sudo apt install remmina` and set up a new connection with the following settings:
+ - Name: Windows2019
+ - Server: 10.20.20.175:3389
+ - Username: Administrator
+ - Password: [password for the administrator account]
+
+![image](https://github.com/user-attachments/assets/0efc4188-7be6-4972-b34a-e408798b371a)
+
+I then hit "Save and connect" and had a working vm with remote desktop
+
+![image](https://github.com/user-attachments/assets/716bed82-dcce-4d44-88a4-40391e4d0575)
