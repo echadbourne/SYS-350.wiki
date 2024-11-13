@@ -166,3 +166,10 @@ I then installed remmina with `sudo apt install remmina` and set up a new connec
 I then hit "Save and connect" and had a working vm with remote desktop
 
 ![image](https://github.com/user-attachments/assets/716bed82-dcce-4d44-88a4-40391e4d0575)
+
+> In order to get RDP to work, I had to enable remote desktop via the settings. Once I hit this button, it was fine.
+> ![image](https://github.com/user-attachments/assets/1e9d7913-fb41-41a5-88aa-4174facca9ff)
+
+## Reflection
+
+This deployment was definitely different form vsphere, but I actually think it went smoother for me than vsphere did. There was a good amount of documentation on openstack, and while it was definitely finicky, it worked pretty much as expected with little issue. I feel like the only problems I had with it were a lack of understanding of the tool on my part, since it is completely new to me, and I already had prior experience with vsphere from other classes. I think this was a pretty good and informative part of the course.
