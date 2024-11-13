@@ -139,7 +139,7 @@ Security group applied
 
 <img width="1070" alt="Screenshot 2024-11-12 at 11 18 53 AM" src="https://github.com/user-attachments/assets/134ba55f-0439-4bf0-8b7d-2b5fa5e83f90">
 
-Security group rules (no idea if these are right)
+Security group rules
 
 <img width="1226" alt="Screenshot 2024-11-12 at 11 19 07 AM" src="https://github.com/user-attachments/assets/30befd07-2622-4237-9d5f-276bccd5419c">
 
