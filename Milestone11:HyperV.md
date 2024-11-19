@@ -68,3 +68,9 @@ Then in order to boot into the windows installer I had to let it fail, then pres
 > - https://learn.microsoft.com/en-us/answers/questions/593350/hyper-v-showed-this-pc-cant-run-windows-11?page=1#answers
 
 After the installation, during initial setup, the internal network did not seem to be working so I had to set it up on the WAN. I can't troubleshoot the internal network if I don't have a working vm on it, and It seemed pointless to make a whole other vm just to test the internal network, so I decided to finish the Win 11 setup and fix it later.
+
+I also had to disable the internet requirement for setting up win 11. I followed the instructions [here](https://www.tomshardware.com/how-to/install-windows-11-without-microsoft-account) but I'll also write them down:
+ - Once the setup wizard starts, press Shift + F10 to bring up an administrator command prompt
+ - Type `OOBE\BYPASSNRO`
+ - The device will reboot
+ - Once it's back, bring up a command prompt again and type `ipconfig /release` to disconnect the internet (Or just unplug it)
