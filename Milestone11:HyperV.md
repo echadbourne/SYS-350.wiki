@@ -52,6 +52,8 @@ I then booted up the vm and assigned the first interface to the WAN and the seco
 
 Judging by the fact that the assigned WAN ip was via DHCP in the class network, I think I assigned the interfaces correctly. So I then set up DHCP for the LAN with an address range of 10.0.5.100-254, and while I shouldn't need to, pfsense helpfully informed me that I could manage the firewall by going to https://10.0.5.1/ which is the internal IP for the LAN interface.
 
+ - The rest of the setup was a pretty basic pfsense setup
+
 ### Windows 11
 
 Windows 11 was very annoying and I had to find the minimum requirements for a vm through trial and error. I assigned it:
