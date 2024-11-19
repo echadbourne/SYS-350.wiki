@@ -74,3 +74,5 @@ I also had to disable the internet requirement for setting up win 11. I followed
  - Type `OOBE\BYPASSNRO`
  - The device will reboot
  - Once it's back, bring up a command prompt again and type `ipconfig /release` to disconnect the internet (Or just unplug it)
+
+At this point I was able to continue the setup without internet, bypassing the need to have it on the WAN, and bypassing the need for a microsoft account.
