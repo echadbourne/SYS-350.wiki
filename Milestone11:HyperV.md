@@ -47,3 +47,6 @@ Install WAC with the installer, I left all the defaults. The WAC dashboard can n
 To create a vm I opened up the Hyper-V Manager, and created a new vm. I left all of the settings default, named it pfsense, and attached the first network adapter to the WAN. Once it was created I turned off secure boot, added a virtual processor, and added a second network adapter attached to the Internal LAN. Here is how my settings worked:
 
 ![image](https://github.com/user-attachments/assets/6b9c8020-722b-43a3-8ce4-bf7509b4d854)
+
+I then booted up the vm and assigned the first interface to the WAN and the second interface to the LAN. I didn't have a great way of verifying that these are the proper assignments until I get the network up and running, so I'll probably just not set up dhcp to be safe.
+
