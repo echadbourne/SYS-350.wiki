@@ -40,4 +40,5 @@ Once Hyper-V was installed I could open the Hyper-V Manager, open the virtual sw
 
 Install WAC with the installer, I left all the defaults. The WAC dashboard can now be accessed at https://localhost:6516/
 
+> At first it didn't install properly so I had to uninstall and reinstall Windows Admin Center to be able to access it
 
