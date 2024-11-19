@@ -42,3 +42,8 @@ Install WAC with the installer, I left all the defaults. The WAC dashboard can n
 
 > At first it didn't install properly so I had to uninstall and reinstall Windows Admin Center to be able to access it
 
+## Creating a vm
+
+To create a vm I opened up the Hyper-V Manager, and created a new vm. I left all of the settings default, named it pfsense, and attached the first network adapter to the WAN. Once it was created I turned off secure boot, added a virtual processor, and added a second network adapter attached to the Internal LAN. Here is how my settings worked:
+
+![image](https://github.com/user-attachments/assets/6b9c8020-722b-43a3-8ce4-bf7509b4d854)
