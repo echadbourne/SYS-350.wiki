@@ -48,5 +48,9 @@ To create a vm I opened up the Hyper-V Manager, and created a new vm. I left all
 
 ![image](https://github.com/user-attachments/assets/6b9c8020-722b-43a3-8ce4-bf7509b4d854)
 
-I then booted up the vm and assigned the first interface to the WAN and the second interface to the LAN. I didn't have a great way of verifying that these are the proper assignments until I get the network up and running, so I'll probably just not set up dhcp to be safe.
+I then booted up the vm and assigned the first interface to the WAN and the second interface to the LAN. 
+
+Judging by the fact that the assigned WAN ip was via DHCP in the class network, I think I assigned the interfaces correctly. So I then set up DHCP for the LAN with an address range of 10.0.5.100-254, and while I shouldn't need to, pfsense helpfully informed me that I could manage the firewall by going to https://10.0.5.1/ which is the internal IP for the LAN interface.
+
+So far windows won't boot as a vm.
 
