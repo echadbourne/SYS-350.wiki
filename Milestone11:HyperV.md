@@ -35,3 +35,9 @@ It then asked for a restart, so I did that.
 Once Hyper-V was installed I could open the Hyper-V Manager, open the virtual switch manager, rename the existing virtual switch, and create two internal virtual switches
 
 ![image](https://github.com/user-attachments/assets/176eb0bf-a8a8-44a7-9b73-abb14f9475d6)
+
+## WAC
+
+Install WAC with the installer, I left all the defaults. The WAC dashboard can now be accessed at https://localhost:6516/
+
+
