@@ -62,5 +62,7 @@ Windows 11 was very annoying and I had to find the minimum requirements for a vm
 
 Then in order to boot into the windows installer I had to let it fail, then press tab + enter and then space to get it to boot to the installer drive. Because it wouldn't recognize my input otherwise.
 
-
-
+> Apparently your supposed to hold down any key while booting up the vm. Because that makes sense.
+> Helpful resources:
+> - https://answers.microsoft.com/en-us/windowsclient/forum/all/unable-to-boot-windows-11-on-hyper-v/c3dec537-6332-405d-b544-87ce2eb874b2 
+> - https://learn.microsoft.com/en-us/answers/questions/593350/hyper-v-showed-this-pc-cant-run-windows-11?page=1#answers
