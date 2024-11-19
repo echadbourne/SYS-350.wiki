@@ -66,3 +66,5 @@ Then in order to boot into the windows installer I had to let it fail, then pres
 > Helpful resources:
 > - https://answers.microsoft.com/en-us/windowsclient/forum/all/unable-to-boot-windows-11-on-hyper-v/c3dec537-6332-405d-b544-87ce2eb874b2 
 > - https://learn.microsoft.com/en-us/answers/questions/593350/hyper-v-showed-this-pc-cant-run-windows-11?page=1#answers
+
+After the installation, during initial setup, the internal network did not seem to be working so I had to set it up on the WAN. I can't troubleshoot the internal network if I don't have a working vm on it, and It seemed pointless to make a whole other vm just to test the internal network, so I decided to finish the Win 11 setup and fix it later.
