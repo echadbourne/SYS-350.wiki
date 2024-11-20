@@ -28,3 +28,9 @@ Specify the parent vhd as the parent vhd
 ![image](https://github.com/user-attachments/assets/8e709610-5cbe-4fd7-9968-d01b36f60aad)
 
 I then made another ubuntu vm with the child disk, keeping all the same specs
+
+![image](https://github.com/user-attachments/assets/e81017af-d0d6-40c9-b0ce-286181c26ebf)
+
+I then turned it on, and it was originally 4mb, and is now 100 mb
+
+![image](https://github.com/user-attachments/assets/061fdfa3-c45c-40c3-9837-0fe22c56a4dc)
