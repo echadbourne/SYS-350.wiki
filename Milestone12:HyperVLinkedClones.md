@@ -73,4 +73,4 @@ I set it up with the Administrator account, and finished the install. The kali c
 
 ## Reflection
 
-[]
+I honestly think that overall, the concepts and logic of automating vms are very similar with pyvmomi and powershell. The basic idea is the same: specify an action and a vm, and it will do that action. The main difference I noticed was the calling of the actions. With pyvmomi we needed to specify a function or a value database style, like an attribute of this, and this and this and so on. With powershell, it was Do-ThisThing, like Get-VM -Name [name] gets the vm with that name. Powershell was way easier for me than pyvmomi, but that may have been just because I was working with it in another class this semester and am overall more familiar with Powershell than with Python. Overall, I could definitely see a similarity with the basic concept, and it was much easier to script with hyper-v because I had that foundation.
