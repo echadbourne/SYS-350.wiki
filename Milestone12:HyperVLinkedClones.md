@@ -61,7 +61,16 @@ Next was to create a new vm with a new os (I of course chose kali) and automate 
 
 I set it up with the Administrator account, and finished the install. The kali child script will also be available in this github
 
+> So I created a script that should make a linked clone the same way we did manually, but it doesn't want to work, and there is not a lot of documentation specifically on linked clones. I got to the point of creating a vm that has the cloned vhd attached, but it won't boot from that vhd. I have no idea why, but I cam pretty darn close, and I'm willing to leave it at that. My resources for this can be found below, and my script can be found in this github.
+>
+>https://4sysops.com/archives/set-and-remove-the-read-only-file-attribute-with-powershell/
+>
+>https://itasapassion.wordpress.com/2014/05/13/change-vm-boot-order-in-powershell/
+>
+>https://www.techtarget.com/searchitoperations/tip/Enable-and-disable-Hyper-V-secure-boot-with-PowerShell
+>
+>https://www.batorfi.nl/2017/02/linked-clones-in-hyper-v.html
 
-https://4sysops.com/archives/set-and-remove-the-read-only-file-attribute-with-powershell/
+## Reflection
 
-https://itasapassion.wordpress.com/2014/05/13/change-vm-boot-order-in-powershell/
+[]
