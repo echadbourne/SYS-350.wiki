@@ -34,3 +34,29 @@ I then made another ubuntu vm with the child disk, keeping all the same specs
 I then turned it on, and it was originally 4mb, and is now 100 mb
 
 ![image](https://github.com/user-attachments/assets/061fdfa3-c45c-40c3-9837-0fe22c56a4dc)
+
+## Automation
+
+3 of the deliverables I did in the form of a script, because I initially read the requirement wrong and I've been making powershell scripts in another class this semester. That script can be found in this github. It can do the following:
+ - Stop sonofubuntu
+ - Start sonofubuntu
+ - Snapshot sonofubuntu
+
+There is functionality for changing the network of sonofubuntu, but the commands don't display the same and I had neither the time nor energy to try and fix it. So this is essentially what the script would do to change the network of sonofubuntu:
+
+![{77C2A2C5-E631-4F48-BCAC-7D9FD67C6A8C}](https://github.com/user-attachments/assets/feb2de23-229d-4765-b681-8861acfdc1d1)
+
+The command do swap networks is: `Get-VM -Name sonofubuntu | Get-VMNetworkAdapter | Connect-VMNetworkAdapter -SwitchName "[name of switch]"
+
+> This script could be repurposed for any or all vms, I just kept it simple by hardcoding sonofubuntu as the target of everything. But it would be very easy to add a blanket get vms in there to get and control all of them, or add a field to specify the name of one, similar to how I did it in pyvmomi
+
+### Kali
+
+Next was to create a new vm with a new os (I of course chose kali) and automate the creation of a linked clone. To start with I needed a new vm, which got these specifications:
+ - Gen 2
+ - 4096 MB (4GB)
+ - Network Hyper-V-WAN
+ - Kali iso
+ - Secure boot off
+
+
