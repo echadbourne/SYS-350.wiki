@@ -63,3 +63,5 @@ I set it up with the Administrator account, and finished the install. The kali c
 
 
 https://4sysops.com/archives/set-and-remove-the-read-only-file-attribute-with-powershell/
+
+https://itasapassion.wordpress.com/2014/05/13/change-vm-boot-order-in-powershell/
