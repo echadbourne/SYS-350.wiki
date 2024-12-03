@@ -59,4 +59,4 @@ Next was to create a new vm with a new os (I of course chose kali) and automate 
  - Kali iso
  - Secure boot off
 
-
+I set it up with the Administrator account, and finished the install. The kali child script will also be available in this github
